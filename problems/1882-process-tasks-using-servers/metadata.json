@@ -1,0 +1,15 @@
+{
+  "id": "1882",
+  "title": "Process Tasks Using Servers",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Heap (Priority Queue)"
+  ],
+  "language": "java",
+  "slug": "process-tasks-using-servers",
+  "acceptanceDate": "2026-11-07T05:00:58.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/process-tasks-using-servers/",
+  "submissionId": 2191071982,
+  "lastUpdated": "2026-12-21T05:08:07.572Z"
+}

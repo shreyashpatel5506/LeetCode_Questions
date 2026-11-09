@@ -1,0 +1,17 @@
+{
+  "id": "1606",
+  "title": "Find Servers That Handled Most Number of Requests",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Heap (Priority Queue)",
+    "Simulation",
+    "Ordered Set"
+  ],
+  "language": "java",
+  "slug": "find-servers-that-handled-most-number-of-requests",
+  "acceptanceDate": "2026-11-09T03:15:25.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/",
+  "submissionId": 2192217972,
+  "lastUpdated": "2026-12-21T05:08:10.903Z"
+}

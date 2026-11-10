@@ -1,0 +1,15 @@
+{
+  "id": "3693",
+  "title": "Climbing Stairs II",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "language": "java",
+  "slug": "climbing-stairs-ii",
+  "acceptanceDate": "2026-11-10T02:19:47.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs-ii/",
+  "submissionId": 2192845729,
+  "lastUpdated": "2026-12-21T05:08:12.531Z"
+}

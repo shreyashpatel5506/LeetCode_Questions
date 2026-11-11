@@ -1,0 +1,15 @@
+{
+  "id": "3789",
+  "title": "Minimum Cost to Acquire Required Items",
+  "difficulty": "Medium",
+  "topics": [
+    "Math",
+    "Greedy"
+  ],
+  "language": "java",
+  "slug": "minimum-cost-to-acquire-required-items",
+  "acceptanceDate": "2026-11-11T03:13:33.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-acquire-required-items/",
+  "submissionId": 2193565218,
+  "lastUpdated": "2026-12-21T05:08:14.539Z"
+}

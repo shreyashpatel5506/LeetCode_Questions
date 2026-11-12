@@ -1,0 +1,14 @@
+{
+  "id": "3105",
+  "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
+  "difficulty": "Easy",
+  "topics": [
+    "Array"
+  ],
+  "language": "java",
+  "slug": "longest-strictly-increasing-or-strictly-decreasing-subarray",
+  "acceptanceDate": "2026-11-12T03:21:37.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/",
+  "submissionId": 2194289877,
+  "lastUpdated": "2026-12-21T05:08:16.184Z"
+}

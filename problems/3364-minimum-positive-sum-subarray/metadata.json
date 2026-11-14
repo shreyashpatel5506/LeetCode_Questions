@@ -1,0 +1,16 @@
+{
+  "id": "3364",
+  "title": "Minimum Positive Sum Subarray ",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Sliding Window",
+    "Prefix Sum"
+  ],
+  "language": "java",
+  "slug": "minimum-positive-sum-subarray",
+  "acceptanceDate": "2026-11-14T01:48:05.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/minimum-positive-sum-subarray/",
+  "submissionId": 2195623538,
+  "lastUpdated": "2026-12-21T05:08:19.495Z"
+}

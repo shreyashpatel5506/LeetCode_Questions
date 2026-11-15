@@ -1,0 +1,17 @@
+{
+  "id": "1524",
+  "title": "Number of Sub-arrays With Odd Sum",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Math",
+    "Dynamic Programming",
+    "Prefix Sum"
+  ],
+  "language": "java",
+  "slug": "number-of-sub-arrays-with-odd-sum",
+  "acceptanceDate": "2026-11-15T03:25:54.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/",
+  "submissionId": 2196335972,
+  "lastUpdated": "2026-12-21T05:08:21.123Z"
+}

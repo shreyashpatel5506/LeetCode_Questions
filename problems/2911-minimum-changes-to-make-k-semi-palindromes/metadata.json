@@ -1,0 +1,16 @@
+{
+  "id": "2911",
+  "title": "Minimum Changes to Make K Semi-palindromes",
+  "difficulty": "Hard",
+  "topics": [
+    "Two Pointers",
+    "String",
+    "Dynamic Programming"
+  ],
+  "language": "java",
+  "slug": "minimum-changes-to-make-k-semi-palindromes",
+  "acceptanceDate": "2026-11-17T03:30:34.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/",
+  "submissionId": 2197697483,
+  "lastUpdated": "2026-12-21T05:08:22.789Z"
+}

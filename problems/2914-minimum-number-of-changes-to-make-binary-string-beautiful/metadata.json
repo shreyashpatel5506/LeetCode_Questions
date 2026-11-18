@@ -1,0 +1,14 @@
+{
+  "id": "2914",
+  "title": "Minimum Number of Changes to Make Binary String Beautiful",
+  "difficulty": "Medium",
+  "topics": [
+    "String"
+  ],
+  "language": "java",
+  "slug": "minimum-number-of-changes-to-make-binary-string-beautiful",
+  "acceptanceDate": "2026-11-18T03:19:16.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/",
+  "submissionId": 2198391366,
+  "lastUpdated": "2026-12-21T05:08:24.429Z"
+}

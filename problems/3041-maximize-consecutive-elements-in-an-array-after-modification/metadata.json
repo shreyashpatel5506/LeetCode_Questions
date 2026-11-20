@@ -1,0 +1,16 @@
+{
+  "id": "3041",
+  "title": "Maximize Consecutive Elements in an Array After Modification",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Sorting"
+  ],
+  "language": "java",
+  "slug": "maximize-consecutive-elements-in-an-array-after-modification",
+  "acceptanceDate": "2026-11-20T03:38:18.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/",
+  "submissionId": 2199709892,
+  "lastUpdated": "2026-12-21T05:08:27.972Z"
+}

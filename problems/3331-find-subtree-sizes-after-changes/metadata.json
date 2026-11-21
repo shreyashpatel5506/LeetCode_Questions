@@ -1,0 +1,18 @@
+{
+  "id": "3331",
+  "title": "Find Subtree Sizes After Changes",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Tree",
+    "Depth-First Search"
+  ],
+  "language": "java",
+  "slug": "find-subtree-sizes-after-changes",
+  "acceptanceDate": "2026-11-21T03:57:09.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/find-subtree-sizes-after-changes/",
+  "submissionId": 2200310372,
+  "lastUpdated": "2026-12-21T05:08:29.619Z"
+}

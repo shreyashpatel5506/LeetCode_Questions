@@ -1,0 +1,14 @@
+{
+  "id": "2124",
+  "title": "Check if All A's Appears Before All B's",
+  "difficulty": "Easy",
+  "topics": [
+    "String"
+  ],
+  "language": "java",
+  "slug": "check-if-all-as-appears-before-all-bs",
+  "acceptanceDate": "2026-11-22T03:27:20.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/",
+  "submissionId": 2200974961,
+  "lastUpdated": "2026-12-21T05:08:31.231Z"
+}

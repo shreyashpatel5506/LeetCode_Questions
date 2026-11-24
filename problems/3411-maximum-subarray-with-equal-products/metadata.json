@@ -1,0 +1,18 @@
+{
+  "id": "3411",
+  "title": "Maximum Subarray With Equal Products",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Math",
+    "Sliding Window",
+    "Enumeration",
+    "Number Theory"
+  ],
+  "language": "java",
+  "slug": "maximum-subarray-with-equal-products",
+  "acceptanceDate": "2026-11-24T06:01:00.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray-with-equal-products/",
+  "submissionId": 2202369596,
+  "lastUpdated": "2026-12-21T05:08:32.853Z"
+}

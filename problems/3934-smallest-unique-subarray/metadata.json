@@ -1,0 +1,19 @@
+{
+  "id": "3934",
+  "title": "Smallest Unique Subarray",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Binary Search",
+    "Rolling Hash",
+    "Suffix Array",
+    "Hash Function"
+  ],
+  "language": "java",
+  "slug": "smallest-unique-subarray",
+  "acceptanceDate": "2026-11-25T06:08:15.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/smallest-unique-subarray/",
+  "submissionId": 2203027940,
+  "lastUpdated": "2026-12-21T05:08:36.176Z"
+}

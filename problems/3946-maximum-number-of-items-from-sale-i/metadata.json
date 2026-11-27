@@ -1,0 +1,16 @@
+{
+  "id": "3946",
+  "title": "Maximum Number of Items From Sale I",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "language": "java",
+  "slug": "maximum-number-of-items-from-sale-i",
+  "acceptanceDate": "2026-11-27T04:04:52.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-items-from-sale-i/",
+  "submissionId": 2204293471,
+  "lastUpdated": "2026-12-21T05:08:37.813Z"
+}

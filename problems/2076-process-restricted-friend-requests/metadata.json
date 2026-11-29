@@ -1,0 +1,15 @@
+{
+  "id": "2076",
+  "title": "Process Restricted Friend Requests",
+  "difficulty": "Hard",
+  "topics": [
+    "Union-Find",
+    "Graph Theory"
+  ],
+  "language": "java",
+  "slug": "process-restricted-friend-requests",
+  "acceptanceDate": "2026-11-29T11:55:39.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/process-restricted-friend-requests/",
+  "submissionId": 2205771758,
+  "lastUpdated": "2026-12-21T05:08:41.073Z"
+}

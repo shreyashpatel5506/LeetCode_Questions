@@ -1,0 +1,20 @@
+{
+  "id": "1202",
+  "title": "Smallest String With Swaps",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Sorting"
+  ],
+  "language": "java",
+  "slug": "smallest-string-with-swaps",
+  "acceptanceDate": "2026-12-02T04:39:40.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+  "submissionId": 2207617186,
+  "lastUpdated": "2026-12-21T05:08:46.232Z"
+}

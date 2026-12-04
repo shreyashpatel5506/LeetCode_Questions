@@ -1,0 +1,15 @@
+{
+  "id": "3884",
+  "title": "First Matching Character From Both Ends",
+  "difficulty": "Easy",
+  "topics": [
+    "Two Pointers",
+    "String"
+  ],
+  "language": "java",
+  "slug": "first-matching-character-from-both-ends",
+  "acceptanceDate": "2026-12-04T04:29:39.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+  "submissionId": 2209047068,
+  "lastUpdated": "2026-12-21T05:08:49.517Z"
+}

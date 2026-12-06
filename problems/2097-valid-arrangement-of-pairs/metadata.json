@@ -1,0 +1,19 @@
+{
+  "id": "2097",
+  "title": "Valid Arrangement of Pairs",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Depth-First Search",
+    "Graph Theory",
+    "Eulerian Circuit",
+    "Eulerian Path",
+    "Semi-Eulerian Graph"
+  ],
+  "language": "java",
+  "slug": "valid-arrangement-of-pairs",
+  "acceptanceDate": "2026-12-06T04:30:47.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+  "submissionId": 2210521494,
+  "lastUpdated": "2026-12-21T05:08:52.848Z"
+}

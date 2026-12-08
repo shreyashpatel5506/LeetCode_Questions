@@ -1,0 +1,15 @@
+{
+  "id": "2256",
+  "title": "Minimum Average Difference",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "language": "java",
+  "slug": "minimum-average-difference",
+  "acceptanceDate": "2026-12-08T13:37:23.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+  "submissionId": 2212370506,
+  "lastUpdated": "2026-12-21T05:08:56.105Z"
+}

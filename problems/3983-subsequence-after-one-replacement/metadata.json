@@ -1,0 +1,15 @@
+{
+  "id": "3983",
+  "title": "Subsequence After One Replacement",
+  "difficulty": "Medium",
+  "topics": [
+    "Two Pointers",
+    "String"
+  ],
+  "language": "java",
+  "slug": "subsequence-after-one-replacement",
+  "acceptanceDate": "2026-12-11T04:39:52.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+  "submissionId": 2214405398,
+  "lastUpdated": "2026-12-21T05:09:00.996Z"
+}

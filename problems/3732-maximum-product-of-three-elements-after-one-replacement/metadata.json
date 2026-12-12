@@ -1,0 +1,17 @@
+{
+  "id": "3732",
+  "title": "Maximum Product of Three Elements After One Replacement",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Math",
+    "Greedy",
+    "Sorting"
+  ],
+  "language": "java",
+  "slug": "maximum-product-of-three-elements-after-one-replacement",
+  "acceptanceDate": "2026-12-12T04:57:30.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+  "submissionId": 2215142086,
+  "lastUpdated": "2026-12-21T05:09:02.608Z"
+}

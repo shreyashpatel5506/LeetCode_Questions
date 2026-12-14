@@ -1,0 +1,16 @@
+{
+  "id": "2088",
+  "title": "Count Fertile Pyramids in a Land",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Matrix"
+  ],
+  "language": "java",
+  "slug": "count-fertile-pyramids-in-a-land",
+  "acceptanceDate": "2026-12-14T08:57:42.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+  "submissionId": 2216735410,
+  "lastUpdated": "2026-12-21T05:09:05.974Z"
+}

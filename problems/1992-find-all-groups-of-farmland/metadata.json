@@ -1,0 +1,17 @@
+{
+  "id": "1992",
+  "title": "Find All Groups of Farmland",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Matrix"
+  ],
+  "language": "java",
+  "slug": "find-all-groups-of-farmland",
+  "acceptanceDate": "2026-12-15T04:35:10.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+  "submissionId": 2217324364,
+  "lastUpdated": "2026-12-21T05:09:07.583Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "3500",
+  "title": "Minimum Cost to Divide Array Into Subarrays",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Prefix Sum",
+    "Li Chao Tree"
+  ],
+  "language": "java",
+  "slug": "minimum-cost-to-divide-array-into-subarrays",
+  "acceptanceDate": "2026-12-18T11:10:31.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+  "submissionId": 2219785368,
+  "lastUpdated": "2026-12-21T05:09:12.444Z"
+}

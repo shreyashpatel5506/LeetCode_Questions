@@ -1,0 +1,15 @@
+{
+  "id": "2060",
+  "title": "Check if an Original String Exists Given Two Encoded Strings",
+  "difficulty": "Hard",
+  "topics": [
+    "String",
+    "Dynamic Programming"
+  ],
+  "language": "java",
+  "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+  "acceptanceDate": "2026-12-21T16:08:25.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+  "submissionId": 2221985011,
+  "lastUpdated": "2026-12-21T23:42:30.596Z"
+}

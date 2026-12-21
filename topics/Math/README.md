@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Math** topic.
 
-## Solved Problems (113)
+## Solved Problems (119)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -60,9 +60,12 @@ This page contains all problems categorized under the **Math** topic.
 | **Maximum 69 Number** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-69-number/) | [Local Solution](../../problems/1323-maximum-69-number/) |
 | **Maximum Difference by Remapping a Digit** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-difference-by-remapping-a-digit/) | [Local Solution](../../problems/2566-maximum-difference-by-remapping-a-digit/) |
 | **Maximum Number of Balls in a Box** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-balls-in-a-box/) | [Local Solution](../../problems/1742-maximum-number-of-balls-in-a-box/) |
+| **Maximum Product of Three Elements After One Replacement** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Local Solution](../../problems/3732-maximum-product-of-three-elements-after-one-replacement/) |
 | **Maximum Product of Three Numbers** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-numbers/) | [Local Solution](../../problems/0628-maximum-product-of-three-numbers/) |
 | **Maximum Product of Two Digits** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-two-digits/) | [Local Solution](../../problems/3536-maximum-product-of-two-digits/) |
+| **Maximum Subarray With Equal Products** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | [Local Solution](../../problems/3411-maximum-subarray-with-equal-products/) |
 | **Minimum Absolute Distance Between Mirror Pairs** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs/) | [Local Solution](../../problems/3761-minimum-absolute-distance-between-mirror-pairs/) |
+| **Minimum Cost to Acquire Required Items** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | [Local Solution](../../problems/3789-minimum-cost-to-acquire-required-items/) |
 | **Minimum Element After Replacement With Digit Sum** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum/) | [Local Solution](../../problems/3300-minimum-element-after-replacement-with-digit-sum/) |
 | **Minimum Jumps to Reach End via Prime Teleportation** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/) | [Local Solution](../../problems/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) |
 | **Minimum Moves to Equal Array Elements** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | [Local Solution](../../problems/0453-minimum-moves-to-equal-array-elements/) |
@@ -76,6 +79,7 @@ This page contains all problems categorized under the **Math** topic.
 | **Number of Digit One** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/number-of-digit-one/) | [Local Solution](../../problems/0233-number-of-digit-one/) |
 | **Number of Good Pairs** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/number-of-good-pairs/) | [Local Solution](../../problems/1512-number-of-good-pairs/) |
 | **Number of Pairs of Interchangeable Rectangles** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/number-of-pairs-of-interchangeable-rectangles/) | [Local Solution](../../problems/2001-number-of-pairs-of-interchangeable-rectangles/) |
+| **Number of Sub-arrays With Odd Sum** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | [Local Solution](../../problems/1524-number-of-sub-arrays-with-odd-sum/) |
 | **Number of Ways to Rearrange Sticks With K Sticks Visible** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | [Local Solution](../../problems/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) |
 | **Number of Ways to Reorder Array to Get Same BST** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/) | [Local Solution](../../problems/1569-number-of-ways-to-reorder-array-to-get-same-bst/) |
 | **Palindrome Number** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/palindrome-number/) | [Local Solution](../../problems/0009-palindrome-number/) |
@@ -88,6 +92,7 @@ This page contains all problems categorized under the **Math** topic.
 | **Power of Two** | `Easy` | `python3` | [LeetCode](https://leetcode.com/problems/power-of-two/) | [Local Solution](../../problems/0231-power-of-two/) |
 | **Predict the Winner** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/predict-the-winner/) | [Local Solution](../../problems/0486-predict-the-winner/) |
 | **Prime Palindrome** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/prime-palindrome/) | [Local Solution](../../problems/0866-prime-palindrome/) |
+| **Product of the Last K Numbers** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/product-of-the-last-k-numbers/) | [Local Solution](../../problems/1352-product-of-the-last-k-numbers/) |
 | **Projection Area of 3D Shapes** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/projection-area-of-3d-shapes/) | [Local Solution](../../problems/0883-projection-area-of-3d-shapes/) |
 | **Rectangle Area** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/rectangle-area/) | [Local Solution](../../problems/0223-rectangle-area/) |
 | **Rectangle Overlap** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/rectangle-overlap/) | [Local Solution](../../problems/0836-rectangle-overlap/) |
@@ -117,5 +122,6 @@ This page contains all problems categorized under the **Math** topic.
 | **Total Waviness of Numbers in Range II** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/total-waviness-of-numbers-in-range-ii/) | [Local Solution](../../problems/3753-total-waviness-of-numbers-in-range-ii/) |
 | **Traffic Signal Color** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | [Local Solution](../../problems/3894-traffic-signal-color/) |
 | **Ugly Number** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/ugly-number/) | [Local Solution](../../problems/0263-ugly-number/) |
+| **Ugly Number III** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | [Local Solution](../../problems/1201-ugly-number-iii/) |
 | **Valid Boomerang** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/valid-boomerang/) | [Local Solution](../../problems/1037-valid-boomerang/) |
 | **XOR Operation in an Array** | `Easy` | `javascript` | [LeetCode](https://leetcode.com/problems/xor-operation-in-an-array/) | [Local Solution](../../problems/1486-xor-operation-in-an-array/) |

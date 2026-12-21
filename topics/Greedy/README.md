@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Greedy** topic.
 
-## Solved Problems (30)
+## Solved Problems (36)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -21,15 +21,21 @@ This page contains all problems categorized under the **Greedy** topic.
 | **Maximum Difference by Remapping a Digit** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-difference-by-remapping-a-digit/) | [Local Solution](../../problems/2566-maximum-difference-by-remapping-a-digit/) |
 | **Maximum Distance in Arrays** | `Medium` | `javascript` | [LeetCode](https://leetcode.com/problems/maximum-distance-in-arrays/) | [Local Solution](../../problems/0624-maximum-distance-in-arrays/) |
 | **Maximum Ice Cream Bars** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-ice-cream-bars/) | [Local Solution](../../problems/1833-maximum-ice-cream-bars/) |
+| **Maximum Number of Items From Sale I** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [Local Solution](../../problems/3946-maximum-number-of-items-from-sale-i/) |
+| **Maximum Number of Items From Sale II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [Local Solution](../../problems/3947-maximum-number-of-items-from-sale-ii/) |
+| **Maximum Product of Three Elements After One Replacement** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Local Solution](../../problems/3732-maximum-product-of-three-elements-after-one-replacement/) |
 | **Maximum Total Subarray Value I** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-total-subarray-value-i/) | [Local Solution](../../problems/3689-maximum-total-subarray-value-i/) |
 | **Minimum Add to Make Parentheses Valid** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | [Local Solution](../../problems/0921-minimum-add-to-make-parentheses-valid/) |
 | **Minimum Cost of Buying Candies With Discount** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/) | [Local Solution](../../problems/2144-minimum-cost-of-buying-candies-with-discount/) |
+| **Minimum Cost to Acquire Required Items** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | [Local Solution](../../problems/3789-minimum-cost-to-acquire-required-items/) |
 | **Minimum Cost to Move Between Indices** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-cost-to-move-between-indices/) | [Local Solution](../../problems/3919-minimum-cost-to-move-between-indices/) |
 | **Minimum Initial Energy to Finish Tasks** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks/) | [Local Solution](../../problems/1665-minimum-initial-energy-to-finish-tasks/) |
 | **Minimum Insertions to Balance a Parentheses String** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | [Local Solution](../../problems/1541-minimum-insertions-to-balance-a-parentheses-string/) |
 | **Minimum Money Required Before Transactions** | `Hard` | `javascript` | [LeetCode](https://leetcode.com/problems/minimum-money-required-before-transactions/) | [Local Solution](../../problems/2412-minimum-money-required-before-transactions/) |
+| **Minimum Number of Food Buckets to Feed the Hamsters** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [Local Solution](../../problems/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
 | **Minimum Number of Pushes to Type Word I** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/) | [Local Solution](../../problems/3014-minimum-number-of-pushes-to-type-word-i/) |
 | **Minimum Number of Pushes to Type Word II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | [Local Solution](../../problems/3016-minimum-number-of-pushes-to-type-word-ii/) |
+| **Minimum Score by Changing Two Elements** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | [Local Solution](../../problems/2567-minimum-score-by-changing-two-elements/) |
 | **Minimum Sum of Squared Difference** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-sum-of-squared-difference/) | [Local Solution](../../problems/2333-minimum-sum-of-squared-difference/) |
 | **Split a String in Balanced Strings** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/split-a-string-in-balanced-strings/) | [Local Solution](../../problems/1221-split-a-string-in-balanced-strings/) |
 | **Split Array Largest Sum** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/split-array-largest-sum/) | [Local Solution](../../problems/0410-split-array-largest-sum/) |

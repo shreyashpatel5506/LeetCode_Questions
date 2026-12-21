@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Binary Search** topic.
 
-## Solved Problems (30)
+## Solved Problems (32)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -34,5 +34,7 @@ This page contains all problems categorized under the **Binary Search** topic.
 | **Search in Rotated Sorted Array** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array/) | [Local Solution](../../problems/0033-search-in-rotated-sorted-array/) |
 | **Search in Rotated Sorted Array II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) | [Local Solution](../../problems/0081-search-in-rotated-sorted-array-ii/) |
 | **Search Insert Position** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/search-insert-position/) | [Local Solution](../../problems/0035-search-insert-position/) |
+| **Smallest Unique Subarray** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/smallest-unique-subarray/) | [Local Solution](../../problems/3934-smallest-unique-subarray/) |
 | **Split Array Largest Sum** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/split-array-largest-sum/) | [Local Solution](../../problems/0410-split-array-largest-sum/) |
 | **Sqrt(x)** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/sqrtx/) | [Local Solution](../../problems/0069-sqrtx/) |
+| **Ugly Number III** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | [Local Solution](../../problems/1201-ugly-number-iii/) |

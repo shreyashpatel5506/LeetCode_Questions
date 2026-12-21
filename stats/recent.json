@@ -1,82 +1,82 @@
 [
   {
-    "id": "2747",
-    "title": "Count Zero Request Servers",
+    "id": "2104",
+    "title": "Sum of Subarray Ranges",
     "difficulty": "Medium",
     "language": "java",
-    "acceptanceDate": "2026-11-06T04:57:06.000Z",
-    "slug": "count-zero-request-servers"
+    "acceptanceDate": "2026-12-20T04:51:55.000Z",
+    "slug": "sum-of-subarray-ranges"
   },
   {
-    "id": "1385",
-    "title": "Find the Distance Value Between Two Arrays",
+    "id": "1961",
+    "title": "Check If String Is a Prefix of Array",
     "difficulty": "Easy",
     "language": "java",
-    "acceptanceDate": "2026-11-05T03:25:31.000Z",
-    "slug": "find-the-distance-value-between-two-arrays"
+    "acceptanceDate": "2026-12-19T05:32:06.000Z",
+    "slug": "check-if-string-is-a-prefix-of-array"
   },
   {
-    "id": "3505",
-    "title": "Minimum Operations to Make Elements Within K Subarrays Equal",
+    "id": "3500",
+    "title": "Minimum Cost to Divide Array Into Subarrays",
     "difficulty": "Hard",
     "language": "java",
-    "acceptanceDate": "2026-11-04T02:43:53.000Z",
-    "slug": "minimum-operations-to-make-elements-within-k-subarrays-equal"
+    "acceptanceDate": "2026-12-18T11:10:31.000Z",
+    "slug": "minimum-cost-to-divide-array-into-subarrays"
   },
   {
-    "id": "3736",
-    "title": "Minimum Moves to Equal Array Elements III",
-    "difficulty": "Easy",
-    "language": "java",
-    "acceptanceDate": "2026-11-03T03:23:23.000Z",
-    "slug": "minimum-moves-to-equal-array-elements-iii"
-  },
-  {
-    "id": "0462",
-    "title": "Minimum Moves to Equal Array Elements II",
+    "id": "3872",
+    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
     "difficulty": "Medium",
     "language": "java",
-    "acceptanceDate": "2026-11-02T02:34:13.000Z",
-    "slug": "minimum-moves-to-equal-array-elements-ii"
+    "acceptanceDate": "2026-12-17T03:34:37.000Z",
+    "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element"
   },
   {
-    "id": "0453",
-    "title": "Minimum Moves to Equal Array Elements",
+    "id": "3738",
+    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
     "difficulty": "Medium",
     "language": "java",
-    "acceptanceDate": "2026-11-01T03:18:38.000Z",
-    "slug": "minimum-moves-to-equal-array-elements"
+    "acceptanceDate": "2026-12-16T09:36:40.000Z",
+    "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element"
   },
   {
-    "id": "4097",
-    "title": "Minimum Value of Merged Integers",
-    "difficulty": "Easy",
-    "language": "java",
-    "acceptanceDate": "2026-11-01T03:13:28.000Z",
-    "slug": "minimum-value-of-merged-integers"
-  },
-  {
-    "id": "3665",
-    "title": "Twisted Mirror Path Count",
+    "id": "1992",
+    "title": "Find All Groups of Farmland",
     "difficulty": "Medium",
     "language": "java",
-    "acceptanceDate": "2026-10-31T04:59:03.000Z",
-    "slug": "twisted-mirror-path-count"
+    "acceptanceDate": "2026-12-15T04:35:10.000Z",
+    "slug": "find-all-groups-of-farmland"
   },
   {
-    "id": "3970",
-    "title": "Shortest Path With At Most K Consecutive Identical Characters",
-    "difficulty": "Medium",
-    "language": "java",
-    "acceptanceDate": "2026-10-30T03:20:25.000Z",
-    "slug": "shortest-path-with-at-most-k-consecutive-identical-characters"
-  },
-  {
-    "id": "3841",
-    "title": "Palindromic Path Queries in a Tree",
+    "id": "2088",
+    "title": "Count Fertile Pyramids in a Land",
     "difficulty": "Hard",
     "language": "java",
-    "acceptanceDate": "2026-10-29T04:34:26.000Z",
-    "slug": "palindromic-path-queries-in-a-tree"
+    "acceptanceDate": "2026-12-14T08:57:42.000Z",
+    "slug": "count-fertile-pyramids-in-a-land"
+  },
+  {
+    "id": "1844",
+    "title": "Replace All Digits with Characters",
+    "difficulty": "Easy",
+    "language": "java",
+    "acceptanceDate": "2026-12-13T04:16:47.000Z",
+    "slug": "replace-all-digits-with-characters"
+  },
+  {
+    "id": "3732",
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "difficulty": "Medium",
+    "language": "java",
+    "acceptanceDate": "2026-12-12T04:57:30.000Z",
+    "slug": "maximum-product-of-three-elements-after-one-replacement"
+  },
+  {
+    "id": "3983",
+    "title": "Subsequence After One Replacement",
+    "difficulty": "Medium",
+    "language": "java",
+    "acceptanceDate": "2026-12-11T04:39:52.000Z",
+    "slug": "subsequence-after-one-replacement"
   }
 ]

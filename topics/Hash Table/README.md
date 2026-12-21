@@ -2,10 +2,11 @@
 
 This page contains all problems categorized under the **Hash Table** topic.
 
-## Solved Problems (71)
+## Solved Problems (77)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Apply Discount Every n Orders** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/) | [Local Solution](../../problems/1357-apply-discount-every-n-orders/) |
 | **Apply Operations on Array to Maximize Sum of Squares** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | [Local Solution](../../problems/2897-apply-operations-on-array-to-maximize-sum-of-squares/) |
 | **Check if Array is Good** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-array-is-good/) | [Local Solution](../../problems/2784-check-if-array-is-good/) |
 | **Check If Array Pairs Are Divisible by k** | `Medium` | `javascript` | [LeetCode](https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/) | [Local Solution](../../problems/1497-check-if-array-pairs-are-divisible-by-k/) |
@@ -26,6 +27,7 @@ This page contains all problems categorized under the **Hash Table** topic.
 | **Find Missing and Repeated Values** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-missing-and-repeated-values/) | [Local Solution](../../problems/2965-find-missing-and-repeated-values/) |
 | **Find Missing Elements** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-missing-elements/) | [Local Solution](../../problems/3731-find-missing-elements/) |
 | **Find Subarrays With Equal Sum** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-subarrays-with-equal-sum/) | [Local Solution](../../problems/2395-find-subarrays-with-equal-sum/) |
+| **Find Subtree Sizes After Changes** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [Local Solution](../../problems/3331-find-subtree-sizes-after-changes/) |
 | **Find the Difference** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-the-difference/) | [Local Solution](../../problems/0389-find-the-difference/) |
 | **Find the Length of the Longest Common Prefix** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/) | [Local Solution](../../problems/3043-find-the-length-of-the-longest-common-prefix/) |
 | **Find the Prefix Common Array of Two Arrays** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/) | [Local Solution](../../problems/2657-find-the-prefix-common-array-of-two-arrays/) |
@@ -40,6 +42,7 @@ This page contains all problems categorized under the **Hash Table** topic.
 | **Majority Element** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/majority-element/) | [Local Solution](../../problems/0169-majority-element/) |
 | **Majority Element II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/majority-element-ii/) | [Local Solution](../../problems/0229-majority-element-ii/) |
 | **Make Array Zero by Subtracting Equal Amounts** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) | [Local Solution](../../problems/2357-make-array-zero-by-subtracting-equal-amounts/) |
+| **Match Substring After Replacement** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/match-substring-after-replacement/) | [Local Solution](../../problems/2301-match-substring-after-replacement/) |
 | **Max Points on a Line** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/max-points-on-a-line/) | [Local Solution](../../problems/0149-max-points-on-a-line/) |
 | **Maximum Number of Balloons** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-balloons/) | [Local Solution](../../problems/1189-maximum-number-of-balloons/) |
 | **Maximum Number of Balls in a Box** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-balls-in-a-box/) | [Local Solution](../../problems/1742-maximum-number-of-balls-in-a-box/) |
@@ -60,12 +63,15 @@ This page contains all problems categorized under the **Hash Table** topic.
 | **Number of Pairs of Interchangeable Rectangles** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/number-of-pairs-of-interchangeable-rectangles/) | [Local Solution](../../problems/2001-number-of-pairs-of-interchangeable-rectangles/) |
 | **Rank Transform of an Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/rank-transform-of-an-array/) | [Local Solution](../../problems/1331-rank-transform-of-an-array/) |
 | **Rearrange Characters to Make Target String** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/rearrange-characters-to-make-target-string/) | [Local Solution](../../problems/2287-rearrange-characters-to-make-target-string/) |
+| **Replace Elements in an Array** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | [Local Solution](../../problems/2295-replace-elements-in-an-array/) |
 | **Roman to Integer** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/roman-to-integer/) | [Local Solution](../../problems/0013-roman-to-integer/) |
 | **Sender With Largest Word Count** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/sender-with-largest-word-count/) | [Local Solution](../../problems/2284-sender-with-largest-word-count/) |
 | **Set Mismatch** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/set-mismatch/) | [Local Solution](../../problems/0645-set-mismatch/) |
 | **Smallest Absent Positive Greater Than Average** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/smallest-absent-positive-greater-than-average/) | [Local Solution](../../problems/3678-smallest-absent-positive-greater-than-average/) |
 | **Smallest Integer Divisible by K** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/smallest-integer-divisible-by-k/) | [Local Solution](../../problems/1015-smallest-integer-divisible-by-k/) |
 | **Smallest Missing Integer Greater Than Sequential Prefix Sum** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | [Local Solution](../../problems/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) |
+| **Smallest String With Swaps** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | [Local Solution](../../problems/1202-smallest-string-with-swaps/) |
+| **Smallest Unique Subarray** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/smallest-unique-subarray/) | [Local Solution](../../problems/3934-smallest-unique-subarray/) |
 | **Sort Array by Increasing Frequency** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/sort-array-by-increasing-frequency/) | [Local Solution](../../problems/1636-sort-array-by-increasing-frequency/) |
 | **Sort Characters By Frequency** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/sort-characters-by-frequency/) | [Local Solution](../../problems/0451-sort-characters-by-frequency/) |
 | **Subarray Sum Equals K** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/subarray-sum-equals-k/) | [Local Solution](../../problems/0560-subarray-sum-equals-k/) |

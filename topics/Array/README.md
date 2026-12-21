@@ -2,10 +2,11 @@
 
 This page contains all problems categorized under the **Array** topic.
 
-## Solved Problems (199)
+## Solved Problems (229)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Apply Discount Every n Orders** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/) | [Local Solution](../../problems/1357-apply-discount-every-n-orders/) |
 | **Apply Operations on Array to Maximize Sum of Squares** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | [Local Solution](../../problems/2897-apply-operations-on-array-to-maximize-sum-of-squares/) |
 | **Average Value of Even Numbers That Are Divisible by Three** | `Easy` | `javascript` | [LeetCode](https://leetcode.com/problems/average-value-of-even-numbers-that-are-divisible-by-three/) | [Local Solution](../../problems/2455-average-value-of-even-numbers-that-are-divisible-by-three/) |
 | **Best Time to Buy and Sell Stock** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [Local Solution](../../problems/0121-best-time-to-buy-and-sell-stock/) |
@@ -20,7 +21,9 @@ This page contains all problems categorized under the **Array** topic.
 | **Check If Array Pairs Are Divisible by k** | `Medium` | `javascript` | [LeetCode](https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/) | [Local Solution](../../problems/1497-check-if-array-pairs-are-divisible-by-k/) |
 | **Check if Grid Satisfies Conditions** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-grid-satisfies-conditions/) | [Local Solution](../../problems/3142-check-if-grid-satisfies-conditions/) |
 | **Check If It Is a Straight Line** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | [Local Solution](../../problems/1232-check-if-it-is-a-straight-line/) |
+| **Check If String Is a Prefix of Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | [Local Solution](../../problems/1961-check-if-string-is-a-prefix-of-array/) |
 | **Check If Two String Arrays are Equivalent** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/) | [Local Solution](../../problems/1662-check-if-two-string-arrays-are-equivalent/) |
+| **Climbing Stairs II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/climbing-stairs-ii/) | [Local Solution](../../problems/3693-climbing-stairs-ii/) |
 | **Compute Decimal Representation** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/compute-decimal-representation/) | [Local Solution](../../problems/3697-compute-decimal-representation/) |
 | **Concatenate Array With Reverse** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/concatenate-array-with-reverse/) | [Local Solution](../../problems/3925-concatenate-array-with-reverse/) |
 | **Concatenation of Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/concatenation-of-array/) | [Local Solution](../../problems/1929-concatenation-of-array/) |
@@ -28,12 +31,15 @@ This page contains all problems categorized under the **Array** topic.
 | **Construct Uniform Parity Array II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/construct-uniform-parity-array-ii/) | [Local Solution](../../problems/3876-construct-uniform-parity-array-ii/) |
 | **Container With Most Water** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/container-with-most-water/) | [Local Solution](../../problems/0011-container-with-most-water/) |
 | **Contains Duplicate** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/contains-duplicate/) | [Local Solution](../../problems/0217-contains-duplicate/) |
+| **Count Fertile Pyramids in a Land** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | [Local Solution](../../problems/2088-count-fertile-pyramids-in-a-land/) |
 | **Count Indices With Opposite Parity** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/count-indices-with-opposite-parity/) | [Local Solution](../../problems/3917-count-indices-with-opposite-parity/) |
 | **Count Islands With Total Value Divisible by K** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | [Local Solution](../../problems/3619-count-islands-with-total-value-divisible-by-k/) |
 | **Count Items Matching a Rule** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/count-items-matching-a-rule/) | [Local Solution](../../problems/1773-count-items-matching-a-rule/) |
 | **Count Negative Numbers in a Sorted Matrix** | `Easy` | `python3` | [LeetCode](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | [Local Solution](../../problems/1351-count-negative-numbers-in-a-sorted-matrix/) |
+| **Count Non-Decreasing Subarrays After K Operations** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | [Local Solution](../../problems/3420-count-non-decreasing-subarrays-after-k-operations/) |
 | **Count Partitions with Even Sum Difference** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/count-partitions-with-even-sum-difference/) | [Local Solution](../../problems/3432-count-partitions-with-even-sum-difference/) |
 | **Count Primes** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/count-primes/) | [Local Solution](../../problems/0204-count-primes/) |
+| **Count Servers that Communicate** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/count-servers-that-communicate/) | [Local Solution](../../problems/1267-count-servers-that-communicate/) |
 | **Count the Number of Consistent Strings** | `Easy` | `javascript` | [LeetCode](https://leetcode.com/problems/count-the-number-of-consistent-strings/) | [Local Solution](../../problems/1684-count-the-number-of-consistent-strings/) |
 | **Count the Number of Vowel Strings in Range** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/count-the-number-of-vowel-strings-in-range/) | [Local Solution](../../problems/2586-count-the-number-of-vowel-strings-in-range/) |
 | **Count Zero Request Servers** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/count-zero-request-servers/) | [Local Solution](../../problems/2747-count-zero-request-servers/) |
@@ -46,6 +52,7 @@ This page contains all problems categorized under the **Array** topic.
 | **Earliest Finish Time for Land and Water Rides II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-ii/) | [Local Solution](../../problems/3635-earliest-finish-time-for-land-and-water-rides-ii/) |
 | **Equal Row and Column Pairs** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/equal-row-and-column-pairs/) | [Local Solution](../../problems/2352-equal-row-and-column-pairs/) |
 | **Find All Duplicates in an Array** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | [Local Solution](../../problems/0442-find-all-duplicates-in-an-array/) |
+| **Find All Groups of Farmland** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-all-groups-of-farmland/) | [Local Solution](../../problems/1992-find-all-groups-of-farmland/) |
 | **Find All Lonely Numbers in the Array** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-all-lonely-numbers-in-the-array/) | [Local Solution](../../problems/2150-find-all-lonely-numbers-in-the-array/) |
 | **Find All Numbers Disappeared in an Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | [Local Solution](../../problems/0448-find-all-numbers-disappeared-in-an-array/) |
 | **Find Closest Number to Zero** | `Easy` | `python3` | [LeetCode](https://leetcode.com/problems/find-closest-number-to-zero/) | [Local Solution](../../problems/2239-find-closest-number-to-zero/) |
@@ -59,8 +66,10 @@ This page contains all problems categorized under the **Array** topic.
 | **Find Numbers with Even Number of Digits** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | [Local Solution](../../problems/1295-find-numbers-with-even-number-of-digits/) |
 | **Find Peak Element** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-peak-element/) | [Local Solution](../../problems/0162-find-peak-element/) |
 | **Find Pivot Index** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-pivot-index/) | [Local Solution](../../problems/0724-find-pivot-index/) |
+| **Find Servers That Handled Most Number of Requests** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | [Local Solution](../../problems/1606-find-servers-that-handled-most-number-of-requests/) |
 | **Find Smallest Letter Greater Than Target** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | [Local Solution](../../problems/0744-find-smallest-letter-greater-than-target/) |
 | **Find Subarrays With Equal Sum** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-subarrays-with-equal-sum/) | [Local Solution](../../problems/2395-find-subarrays-with-equal-sum/) |
+| **Find Subtree Sizes After Changes** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [Local Solution](../../problems/3331-find-subtree-sizes-after-changes/) |
 | **Find Target Indices After Sorting Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | [Local Solution](../../problems/2089-find-target-indices-after-sorting-array/) |
 | **Find the Distance Value Between Two Arrays** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | [Local Solution](../../problems/1385-find-the-distance-value-between-two-arrays/) |
 | **Find the Duplicate Number** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-the-duplicate-number/) | [Local Solution](../../problems/0287-find-the-duplicate-number/) |
@@ -80,13 +89,18 @@ This page contains all problems categorized under the **Array** topic.
 | **Largest Triangle Area** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/largest-triangle-area/) | [Local Solution](../../problems/0812-largest-triangle-area/) |
 | **Left and Right Sum Differences** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/left-and-right-sum-differences/) | [Local Solution](../../problems/2574-left-and-right-sum-differences/) |
 | **Lemonade Change** | `Easy` | `python` | [LeetCode](https://leetcode.com/problems/lemonade-change/) | [Local Solution](../../problems/0860-lemonade-change/) |
+| **Longest Arithmetic Sequence After Changing At Most One Element** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | [Local Solution](../../problems/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) |
 | **Longest Common Prefix** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/longest-common-prefix/) | [Local Solution](../../problems/0014-longest-common-prefix/) |
 | **Longest Common Suffix Queries** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/longest-common-suffix-queries/) | [Local Solution](../../problems/3093-longest-common-suffix-queries/) |
+| **Longest Non-Decreasing Subarray After Replacing at Most One Element** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | [Local Solution](../../problems/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) |
+| **Longest Strictly Increasing or Strictly Decreasing Subarray** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/) | [Local Solution](../../problems/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) |
 | **Majority Element** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/majority-element/) | [Local Solution](../../problems/0169-majority-element/) |
 | **Majority Element II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/majority-element-ii/) | [Local Solution](../../problems/0229-majority-element-ii/) |
 | **Make Array Zero by Subtracting Equal Amounts** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) | [Local Solution](../../problems/2357-make-array-zero-by-subtracting-equal-amounts/) |
+| **Match Substring After Replacement** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/match-substring-after-replacement/) | [Local Solution](../../problems/2301-match-substring-after-replacement/) |
 | **Max Consecutive Ones** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/max-consecutive-ones/) | [Local Solution](../../problems/0485-max-consecutive-ones/) |
 | **Max Points on a Line** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/max-points-on-a-line/) | [Local Solution](../../problems/0149-max-points-on-a-line/) |
+| **Maximize Consecutive Elements in an Array After Modification** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) | [Local Solution](../../problems/3041-maximize-consecutive-elements-in-an-array-after-modification/) |
 | **Maximize Fixed Points After Deletions** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/maximize-fixed-points-after-deletions/) | [Local Solution](../../problems/3920-maximize-fixed-points-after-deletions/) |
 | **Maximum Alternating Sum of Squares** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | [Local Solution](../../problems/3727-maximum-alternating-sum-of-squares/) |
 | **Maximum Average Subarray I** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-average-subarray-i/) | [Local Solution](../../problems/0643-maximum-average-subarray-i/) |
@@ -96,20 +110,26 @@ This page contains all problems categorized under the **Array** topic.
 | **Maximum Height of a Triangle** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-height-of-a-triangle/) | [Local Solution](../../problems/3200-maximum-height-of-a-triangle/) |
 | **Maximum Ice Cream Bars** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-ice-cream-bars/) | [Local Solution](../../problems/1833-maximum-ice-cream-bars/) |
 | **Maximum K to Sort a Permutation** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | [Local Solution](../../problems/3644-maximum-k-to-sort-a-permutation/) |
+| **Maximum Number of Items From Sale I** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [Local Solution](../../problems/3946-maximum-number-of-items-from-sale-i/) |
+| **Maximum Number of Items From Sale II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [Local Solution](../../problems/3947-maximum-number-of-items-from-sale-ii/) |
 | **Maximum Number of Jumps to Reach the Last Index** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-jumps-to-reach-the-last-index/) | [Local Solution](../../problems/2770-maximum-number-of-jumps-to-reach-the-last-index/) |
 | **Maximum Number of Pairs in Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-pairs-in-array/) | [Local Solution](../../problems/2341-maximum-number-of-pairs-in-array/) |
 | **Maximum Population Year** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-population-year/) | [Local Solution](../../problems/1854-maximum-population-year/) |
+| **Maximum Product of Three Elements After One Replacement** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Local Solution](../../problems/3732-maximum-product-of-three-elements-after-one-replacement/) |
 | **Maximum Product of Three Numbers** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-numbers/) | [Local Solution](../../problems/0628-maximum-product-of-three-numbers/) |
 | **Maximum Product of Two Elements in an Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | [Local Solution](../../problems/1464-maximum-product-of-two-elements-in-an-array/) |
 | **Maximum Subarray** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-subarray/) | [Local Solution](../../problems/0053-maximum-subarray/) |
+| **Maximum Subarray With Equal Products** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | [Local Solution](../../problems/3411-maximum-subarray-with-equal-products/) |
 | **Maximum Total Subarray Value I** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-total-subarray-value-i/) | [Local Solution](../../problems/3689-maximum-total-subarray-value-i/) |
 | **Median of Two Sorted Arrays** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/median-of-two-sorted-arrays/) | [Local Solution](../../problems/0004-median-of-two-sorted-arrays/) |
 | **Merge Intervals** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/merge-intervals/) | [Local Solution](../../problems/0056-merge-intervals/) |
 | **Merge Sorted Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/merge-sorted-array/) | [Local Solution](../../problems/0088-merge-sorted-array/) |
 | **Min Max Game** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/min-max-game/) | [Local Solution](../../problems/2293-min-max-game/) |
 | **Minimum Absolute Distance Between Mirror Pairs** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs/) | [Local Solution](../../problems/3761-minimum-absolute-distance-between-mirror-pairs/) |
+| **Minimum Average Difference** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | [Local Solution](../../problems/2256-minimum-average-difference/) |
 | **Minimum Common Value** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-common-value/) | [Local Solution](../../problems/2540-minimum-common-value/) |
 | **Minimum Cost of Buying Candies With Discount** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/) | [Local Solution](../../problems/2144-minimum-cost-of-buying-candies-with-discount/) |
+| **Minimum Cost to Divide Array Into Subarrays** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | [Local Solution](../../problems/3500-minimum-cost-to-divide-array-into-subarrays/) |
 | **Minimum Cost to Move Between Indices** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-cost-to-move-between-indices/) | [Local Solution](../../problems/3919-minimum-cost-to-move-between-indices/) |
 | **Minimum Distance Between Three Equal Elements I** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-i/) | [Local Solution](../../problems/3740-minimum-distance-between-three-equal-elements-i/) |
 | **Minimum Distance Between Three Equal Elements II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/) | [Local Solution](../../problems/3741-minimum-distance-between-three-equal-elements-ii/) |
@@ -126,6 +146,8 @@ This page contains all problems categorized under the **Array** topic.
 | **Minimum Operations to Exceed Threshold Value II** | `Medium` | `javascript` | [LeetCode](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-ii/) | [Local Solution](../../problems/3066-minimum-operations-to-exceed-threshold-value-ii/) |
 | **Minimum Operations to Make Elements Within K Subarrays Equal** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) | [Local Solution](../../problems/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) |
 | **Minimum Operations to Sort a Permutation** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) | [Local Solution](../../problems/3942-minimum-operations-to-sort-a-permutation/) |
+| **Minimum Positive Sum Subarray ** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-positive-sum-subarray/) | [Local Solution](../../problems/3364-minimum-positive-sum-subarray/) |
+| **Minimum Score by Changing Two Elements** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | [Local Solution](../../problems/2567-minimum-score-by-changing-two-elements/) |
 | **Minimum Sum of Squared Difference** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-sum-of-squared-difference/) | [Local Solution](../../problems/2333-minimum-sum-of-squared-difference/) |
 | **Minimum Swaps to Sort by Digit Sum** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | [Local Solution](../../problems/3551-minimum-swaps-to-sort-by-digit-sum/) |
 | **Minimum XOR Path in a Grid** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | [Local Solution](../../problems/3882-minimum-xor-path-in-a-grid/) |
@@ -138,6 +160,7 @@ This page contains all problems categorized under the **Array** topic.
 | **Number of Pairs of Interchangeable Rectangles** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/number-of-pairs-of-interchangeable-rectangles/) | [Local Solution](../../problems/2001-number-of-pairs-of-interchangeable-rectangles/) |
 | **Number of Senior Citizens** | `Easy` | `c` | [LeetCode](https://leetcode.com/problems/number-of-senior-citizens/) | [Local Solution](../../problems/2678-number-of-senior-citizens/) |
 | **Number of Strings That Appear as Substrings in Word** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | [Local Solution](../../problems/1967-number-of-strings-that-appear-as-substrings-in-word/) |
+| **Number of Sub-arrays With Odd Sum** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | [Local Solution](../../problems/1524-number-of-sub-arrays-with-odd-sum/) |
 | **Number of Ways to Reorder Array to Get Same BST** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/) | [Local Solution](../../problems/1569-number-of-ways-to-reorder-array-to-get-same-bst/) |
 | **Palindromic Path Queries in a Tree** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | [Local Solution](../../problems/3841-palindromic-path-queries-in-a-tree/) |
 | **Partition Array According to Given Pivot** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/partition-array-according-to-given-pivot/) | [Local Solution](../../problems/2161-partition-array-according-to-given-pivot/) |
@@ -146,13 +169,16 @@ This page contains all problems categorized under the **Array** topic.
 | **Peak Index in a Mountain Array** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | [Local Solution](../../problems/0852-peak-index-in-a-mountain-array/) |
 | **Plus One** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/plus-one/) | [Local Solution](../../problems/0066-plus-one/) |
 | **Predict the Winner** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/predict-the-winner/) | [Local Solution](../../problems/0486-predict-the-winner/) |
+| **Process Tasks Using Servers** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/process-tasks-using-servers/) | [Local Solution](../../problems/1882-process-tasks-using-servers/) |
 | **Product of Array Except Self** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/product-of-array-except-self/) | [Local Solution](../../problems/0238-product-of-array-except-self/) |
+| **Product of the Last K Numbers** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/product-of-the-last-k-numbers/) | [Local Solution](../../problems/1352-product-of-the-last-k-numbers/) |
 | **Projection Area of 3D Shapes** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/projection-area-of-3d-shapes/) | [Local Solution](../../problems/0883-projection-area-of-3d-shapes/) |
 | **Range Sum Query - Immutable** | `Easy` | `javascript` | [LeetCode](https://leetcode.com/problems/range-sum-query-immutable/) | [Local Solution](../../problems/0303-range-sum-query-immutable/) |
 | **Rank Transform of an Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/rank-transform-of-an-array/) | [Local Solution](../../problems/1331-rank-transform-of-an-array/) |
 | **Remove Covered Intervals** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/remove-covered-intervals/) | [Local Solution](../../problems/1288-remove-covered-intervals/) |
 | **Remove Duplicates from Sorted Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [Local Solution](../../problems/0026-remove-duplicates-from-sorted-array/) |
 | **Remove Element** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/remove-element/) | [Local Solution](../../problems/0027-remove-element/) |
+| **Replace Elements in an Array** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | [Local Solution](../../problems/2295-replace-elements-in-an-array/) |
 | **Replace Elements with Greatest Element on Right Side** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | [Local Solution](../../problems/1299-replace-elements-with-greatest-element-on-right-side/) |
 | **Richest Customer Wealth** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/richest-customer-wealth/) | [Local Solution](../../problems/1672-richest-customer-wealth/) |
 | **Rotate Function** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/rotate-function/) | [Local Solution](../../problems/0396-rotate-function/) |
@@ -180,6 +206,8 @@ This page contains all problems categorized under the **Array** topic.
 | **Smallest Missing Integer Greater Than Sequential Prefix Sum** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | [Local Solution](../../problems/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) |
 | **Smallest Range I** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/smallest-range-i/) | [Local Solution](../../problems/0908-smallest-range-i/) |
 | **Smallest Stable Index I** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/smallest-stable-index-i/) | [Local Solution](../../problems/3903-smallest-stable-index-i/) |
+| **Smallest String With Swaps** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | [Local Solution](../../problems/1202-smallest-string-with-swaps/) |
+| **Smallest Unique Subarray** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/smallest-unique-subarray/) | [Local Solution](../../problems/3934-smallest-unique-subarray/) |
 | **Snake in Matrix** | `Easy` | `c` | [LeetCode](https://leetcode.com/problems/snake-in-matrix/) | [Local Solution](../../problems/3248-snake-in-matrix/) |
 | **Sort an Array** | `Medium` | `javascript` | [LeetCode](https://leetcode.com/problems/sort-an-array/) | [Local Solution](../../problems/0912-sort-an-array/) |
 | **Sort Array by Increasing Frequency** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/sort-array-by-increasing-frequency/) | [Local Solution](../../problems/1636-sort-array-by-increasing-frequency/) |
@@ -193,6 +221,7 @@ This page contains all problems categorized under the **Array** topic.
 | **Sum of GCD of Formed Pairs** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | [Local Solution](../../problems/3867-sum-of-gcd-of-formed-pairs/) |
 | **Sum of Sortable Integers** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/sum-of-sortable-integers/) | [Local Solution](../../problems/3886-sum-of-sortable-integers/) |
 | **Sum of Squares of Special Elements ** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/sum-of-squares-of-special-elements/) | [Local Solution](../../problems/2778-sum-of-squares-of-special-elements/) |
+| **Sum of Subarray Ranges** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/) | [Local Solution](../../problems/2104-sum-of-subarray-ranges/) |
 | **Summary Ranges** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/summary-ranges/) | [Local Solution](../../problems/0228-summary-ranges/) |
 | **Toggle Light Bulbs** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | [Local Solution](../../problems/3842-toggle-light-bulbs/) |
 | **Top K Frequent Elements** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/top-k-frequent-elements/) | [Local Solution](../../problems/0347-top-k-frequent-elements/) |
@@ -203,5 +232,6 @@ This page contains all problems categorized under the **Array** topic.
 | **Two Furthest Houses With Different Colors** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/two-furthest-houses-with-different-colors/) | [Local Solution](../../problems/2078-two-furthest-houses-with-different-colors/) |
 | **Two Sum** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/two-sum/) | [Local Solution](../../problems/0001-two-sum/) |
 | **Unique Email Addresses** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/unique-email-addresses/) | [Local Solution](../../problems/0929-unique-email-addresses/) |
+| **Valid Arrangement of Pairs** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/valid-arrangement-of-pairs/) | [Local Solution](../../problems/2097-valid-arrangement-of-pairs/) |
 | **Valid Boomerang** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/valid-boomerang/) | [Local Solution](../../problems/1037-valid-boomerang/) |
 | **Weighted Word Mapping** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/weighted-word-mapping/) | [Local Solution](../../problems/3838-weighted-word-mapping/) |

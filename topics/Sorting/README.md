@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Sorting** topic.
 
-## Solved Problems (52)
+## Solved Problems (57)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -24,9 +24,12 @@ This page contains all problems categorized under the **Sorting** topic.
 | **Majority Element** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/majority-element/) | [Local Solution](../../problems/0169-majority-element/) |
 | **Majority Element II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/majority-element-ii/) | [Local Solution](../../problems/0229-majority-element-ii/) |
 | **Make Array Zero by Subtracting Equal Amounts** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) | [Local Solution](../../problems/2357-make-array-zero-by-subtracting-equal-amounts/) |
+| **Maximize Consecutive Elements in an Array After Modification** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) | [Local Solution](../../problems/3041-maximize-consecutive-elements-in-an-array-after-modification/) |
 | **Maximize Fixed Points After Deletions** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/maximize-fixed-points-after-deletions/) | [Local Solution](../../problems/3920-maximize-fixed-points-after-deletions/) |
 | **Maximum Alternating Sum of Squares** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | [Local Solution](../../problems/3727-maximum-alternating-sum-of-squares/) |
 | **Maximum Ice Cream Bars** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-ice-cream-bars/) | [Local Solution](../../problems/1833-maximum-ice-cream-bars/) |
+| **Maximum Number of Items From Sale II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [Local Solution](../../problems/3947-maximum-number-of-items-from-sale-ii/) |
+| **Maximum Product of Three Elements After One Replacement** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Local Solution](../../problems/3732-maximum-product-of-three-elements-after-one-replacement/) |
 | **Maximum Product of Three Numbers** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-numbers/) | [Local Solution](../../problems/0628-maximum-product-of-three-numbers/) |
 | **Maximum Product of Two Digits** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-two-digits/) | [Local Solution](../../problems/3536-maximum-product-of-two-digits/) |
 | **Maximum Product of Two Elements in an Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | [Local Solution](../../problems/1464-maximum-product-of-two-elements-in-an-array/) |
@@ -37,6 +40,7 @@ This page contains all problems categorized under the **Sorting** topic.
 | **Minimum Money Required Before Transactions** | `Hard` | `javascript` | [LeetCode](https://leetcode.com/problems/minimum-money-required-before-transactions/) | [Local Solution](../../problems/2412-minimum-money-required-before-transactions/) |
 | **Minimum Moves to Equal Array Elements II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | [Local Solution](../../problems/0462-minimum-moves-to-equal-array-elements-ii/) |
 | **Minimum Number of Pushes to Type Word II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | [Local Solution](../../problems/3016-minimum-number-of-pushes-to-type-word-ii/) |
+| **Minimum Score by Changing Two Elements** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | [Local Solution](../../problems/2567-minimum-score-by-changing-two-elements/) |
 | **Minimum Sum of Squared Difference** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-sum-of-squared-difference/) | [Local Solution](../../problems/2333-minimum-sum-of-squared-difference/) |
 | **Minimum Swaps to Sort by Digit Sum** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | [Local Solution](../../problems/3551-minimum-swaps-to-sort-by-digit-sum/) |
 | **Missing Number** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/missing-number/) | [Local Solution](../../problems/0268-missing-number/) |
@@ -44,6 +48,7 @@ This page contains all problems categorized under the **Sorting** topic.
 | **Remove Covered Intervals** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/remove-covered-intervals/) | [Local Solution](../../problems/1288-remove-covered-intervals/) |
 | **Set Mismatch** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/set-mismatch/) | [Local Solution](../../problems/0645-set-mismatch/) |
 | **Smallest Missing Integer Greater Than Sequential Prefix Sum** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | [Local Solution](../../problems/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) |
+| **Smallest String With Swaps** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | [Local Solution](../../problems/1202-smallest-string-with-swaps/) |
 | **Sort an Array** | `Medium` | `javascript` | [LeetCode](https://leetcode.com/problems/sort-an-array/) | [Local Solution](../../problems/0912-sort-an-array/) |
 | **Sort Array by Increasing Frequency** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/sort-array-by-increasing-frequency/) | [Local Solution](../../problems/1636-sort-array-by-increasing-frequency/) |
 | **Sort Characters By Frequency** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/sort-characters-by-frequency/) | [Local Solution](../../problems/0451-sort-characters-by-frequency/) |

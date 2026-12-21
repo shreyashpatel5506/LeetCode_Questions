@@ -2,15 +2,17 @@
 
 This page contains all problems categorized under the **String** topic.
 
-## Solved Problems (89)
+## Solved Problems (101)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **Add Binary** | `Easy` | `python3` | [LeetCode](https://leetcode.com/problems/add-binary/) | [Local Solution](../../problems/0067-add-binary/) |
 | **Calculate Digit Sum of a String** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | [Local Solution](../../problems/2243-calculate-digit-sum-of-a-string/) |
+| **Check if All A's Appears Before All B's** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | [Local Solution](../../problems/2124-check-if-all-as-appears-before-all-bs/) |
 | **Check If Digits Are Equal in String After Operations I** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-digits-are-equal-in-string-after-operations-i/) | [Local Solution](../../problems/3461-check-if-digits-are-equal-in-string-after-operations-i/) |
 | **Check if Number Has Equal Digit Count and Digit Value** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-number-has-equal-digit-count-and-digit-value/) | [Local Solution](../../problems/2283-check-if-number-has-equal-digit-count-and-digit-value/) |
 | **Check if One String Swap Can Make Strings Equal** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-one-string-swap-can-make-strings-equal/) | [Local Solution](../../problems/1790-check-if-one-string-swap-can-make-strings-equal/) |
+| **Check If String Is a Prefix of Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | [Local Solution](../../problems/1961-check-if-string-is-a-prefix-of-array/) |
 | **Check if Strings Can be Made Equal With Operations I** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-strings-can-be-made-equal-with-operations-i/) | [Local Solution](../../problems/2839-check-if-strings-can-be-made-equal-with-operations-i/) |
 | **Check if Two Chessboard Squares Have the Same Color** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-two-chessboard-squares-have-the-same-color/) | [Local Solution](../../problems/3274-check-if-two-chessboard-squares-have-the-same-color/) |
 | **Check If Two String Arrays are Equivalent** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/) | [Local Solution](../../problems/1662-check-if-two-string-arrays-are-equivalent/) |
@@ -29,11 +31,13 @@ This page contains all problems categorized under the **String** topic.
 | **Execution of All Suffix Instructions Staying in a Grid** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/execution-of-all-suffix-instructions-staying-in-a-grid/) | [Local Solution](../../problems/2120-execution-of-all-suffix-instructions-staying-in-a-grid/) |
 | **Existence of a Substring in a String and Its Reverse** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/existence-of-a-substring-in-a-string-and-its-reverse/) | [Local Solution](../../problems/3083-existence-of-a-substring-in-a-string-and-its-reverse/) |
 | **Find All Anagrams in a String** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | [Local Solution](../../problems/0438-find-all-anagrams-in-a-string/) |
+| **Find Subtree Sizes After Changes** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [Local Solution](../../problems/3331-find-subtree-sizes-after-changes/) |
 | **Find the Difference** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-the-difference/) | [Local Solution](../../problems/0389-find-the-difference/) |
 | **Find the Index of the First Occurrence in a String** | `Easy` | `php` | [LeetCode](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | [Local Solution](../../problems/0028-find-the-index-of-the-first-occurrence-in-a-string/) |
 | **Find the Length of the Longest Common Prefix** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/) | [Local Solution](../../problems/3043-find-the-length-of-the-longest-common-prefix/) |
 | **Find Words Containing Character** | `Easy` | `javascript` | [LeetCode](https://leetcode.com/problems/find-words-containing-character/) | [Local Solution](../../problems/2942-find-words-containing-character/) |
 | **First Letter to Appear Twice** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/first-letter-to-appear-twice/) | [Local Solution](../../problems/2351-first-letter-to-appear-twice/) |
+| **First Matching Character From Both Ends** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [Local Solution](../../problems/3884-first-matching-character-from-both-ends/) |
 | **First Unique Character in a String** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/first-unique-character-in-a-string/) | [Local Solution](../../problems/0387-first-unique-character-in-a-string/) |
 | **Fizz Buzz** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/fizz-buzz/) | [Local Solution](../../problems/0412-fizz-buzz/) |
 | **Furthest Point From Origin** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/furthest-point-from-origin/) | [Local Solution](../../problems/2833-furthest-point-from-origin/) |
@@ -47,13 +51,17 @@ This page contains all problems categorized under the **String** topic.
 | **Longest Common Prefix** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/longest-common-prefix/) | [Local Solution](../../problems/0014-longest-common-prefix/) |
 | **Longest Common Suffix Queries** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/longest-common-suffix-queries/) | [Local Solution](../../problems/3093-longest-common-suffix-queries/) |
 | **Longest Valid Parentheses** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/longest-valid-parentheses/) | [Local Solution](../../problems/0032-longest-valid-parentheses/) |
+| **Match Substring After Replacement** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/match-substring-after-replacement/) | [Local Solution](../../problems/2301-match-substring-after-replacement/) |
 | **Maximum Number of Balloons** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-balloons/) | [Local Solution](../../problems/1189-maximum-number-of-balloons/) |
 | **Maximum Number of Words You Can Type** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-words-you-can-type/) | [Local Solution](../../problems/1935-maximum-number-of-words-you-can-type/) |
 | **Maximum Repeating Substring** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-repeating-substring/) | [Local Solution](../../problems/1668-maximum-repeating-substring/) |
 | **Merge Strings Alternately** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/merge-strings-alternately/) | [Local Solution](../../problems/1768-merge-strings-alternately/) |
 | **Minimum Add to Make Parentheses Valid** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | [Local Solution](../../problems/0921-minimum-add-to-make-parentheses-valid/) |
+| **Minimum Changes to Make K Semi-palindromes** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | [Local Solution](../../problems/2911-minimum-changes-to-make-k-semi-palindromes/) |
 | **Minimum Distance to Type a Word Using Two Fingers** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/minimum-distance-to-type-a-word-using-two-fingers/) | [Local Solution](../../problems/1320-minimum-distance-to-type-a-word-using-two-fingers/) |
 | **Minimum Insertions to Balance a Parentheses String** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | [Local Solution](../../problems/1541-minimum-insertions-to-balance-a-parentheses-string/) |
+| **Minimum Number of Changes to Make Binary String Beautiful** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | [Local Solution](../../problems/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) |
+| **Minimum Number of Food Buckets to Feed the Hamsters** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [Local Solution](../../problems/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
 | **Minimum Number of Pushes to Type Word I** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/) | [Local Solution](../../problems/3014-minimum-number-of-pushes-to-type-word-i/) |
 | **Minimum Number of Pushes to Type Word II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | [Local Solution](../../problems/3016-minimum-number-of-pushes-to-type-word-ii/) |
 | **Minimum Operations to Sort a String** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | [Local Solution](../../problems/3863-minimum-operations-to-sort-a-string/) |
@@ -66,6 +74,8 @@ This page contains all problems categorized under the **String** topic.
 | **Rearrange Characters to Make Target String** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/rearrange-characters-to-make-target-string/) | [Local Solution](../../problems/2287-rearrange-characters-to-make-target-string/) |
 | **Remove Invalid Parentheses** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/remove-invalid-parentheses/) | [Local Solution](../../problems/0301-remove-invalid-parentheses/) |
 | **Remove Outermost Parentheses** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/remove-outermost-parentheses/) | [Local Solution](../../problems/1021-remove-outermost-parentheses/) |
+| **Replace All Digits with Characters** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | [Local Solution](../../problems/1844-replace-all-digits-with-characters/) |
+| **Resulting String After Adjacent Removals** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [Local Solution](../../problems/3561-resulting-string-after-adjacent-removals/) |
 | **Reverse Degree of a String** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/reverse-degree-of-a-string/) | [Local Solution](../../problems/3498-reverse-degree-of-a-string/) |
 | **Reverse Prefix of Word** | `Easy` | `javascript` | [LeetCode](https://leetcode.com/problems/reverse-prefix-of-word/) | [Local Solution](../../problems/2000-reverse-prefix-of-word/) |
 | **Reverse String** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/reverse-string/) | [Local Solution](../../problems/0344-reverse-string/) |
@@ -81,10 +91,12 @@ This page contains all problems categorized under the **String** topic.
 | **Shortest Distance to Target String in a Circular Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/shortest-distance-to-target-string-in-a-circular-array/) | [Local Solution](../../problems/2515-shortest-distance-to-target-string-in-a-circular-array/) |
 | **Shortest Path With At Most K Consecutive Identical Characters** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | [Local Solution](../../problems/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) |
 | **Slowest Key** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/slowest-key/) | [Local Solution](../../problems/1629-slowest-key/) |
+| **Smallest String With Swaps** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | [Local Solution](../../problems/1202-smallest-string-with-swaps/) |
 | **Snake in Matrix** | `Easy` | `c` | [LeetCode](https://leetcode.com/problems/snake-in-matrix/) | [Local Solution](../../problems/3248-snake-in-matrix/) |
 | **Sort Characters By Frequency** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/sort-characters-by-frequency/) | [Local Solution](../../problems/0451-sort-characters-by-frequency/) |
 | **Sort Vowels by Frequency** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/sort-vowels-by-frequency/) | [Local Solution](../../problems/3913-sort-vowels-by-frequency/) |
 | **Split a String in Balanced Strings** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/split-a-string-in-balanced-strings/) | [Local Solution](../../problems/1221-split-a-string-in-balanced-strings/) |
+| **Subsequence After One Replacement** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | [Local Solution](../../problems/3983-subsequence-after-one-replacement/) |
 | **Sum of Digits of String After Convert** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/sum-of-digits-of-string-after-convert/) | [Local Solution](../../problems/1945-sum-of-digits-of-string-after-convert/) |
 | **Top K Frequent Words** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/top-k-frequent-words/) | [Local Solution](../../problems/0692-top-k-frequent-words/) |
 | **Traffic Signal Color** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | [Local Solution](../../problems/3894-traffic-signal-color/) |

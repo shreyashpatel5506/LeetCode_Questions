@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Simulation** topic.
 
-## Solved Problems (37)
+## Solved Problems (40)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -18,6 +18,7 @@ This page contains all problems categorized under the **Simulation** topic.
 | **Cyclically Rotating a Grid** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/cyclically-rotating-a-grid/) | [Local Solution](../../problems/1914-cyclically-rotating-a-grid/) |
 | **Equal Row and Column Pairs** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/equal-row-and-column-pairs/) | [Local Solution](../../problems/2352-equal-row-and-column-pairs/) |
 | **Execution of All Suffix Instructions Staying in a Grid** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/execution-of-all-suffix-instructions-staying-in-a-grid/) | [Local Solution](../../problems/2120-execution-of-all-suffix-instructions-staying-in-a-grid/) |
+| **Find Servers That Handled Most Number of Requests** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | [Local Solution](../../problems/1606-find-servers-that-handled-most-number-of-requests/) |
 | **Find the Child Who Has the Ball After K Seconds** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-the-child-who-has-the-ball-after-k-seconds/) | [Local Solution](../../problems/3178-find-the-child-who-has-the-ball-after-k-seconds/) |
 | **Find the Winning Player in Coin Game** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-the-winning-player-in-coin-game/) | [Local Solution](../../problems/3222-find-the-winning-player-in-coin-game/) |
 | **Find Triangular Sum of an Array** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/find-triangular-sum-of-an-array/) | [Local Solution](../../problems/2221-find-triangular-sum-of-an-array/) |
@@ -29,6 +30,8 @@ This page contains all problems categorized under the **Simulation** topic.
 | **Partition Array According to Given Pivot** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/partition-array-according-to-given-pivot/) | [Local Solution](../../problems/2161-partition-array-according-to-given-pivot/) |
 | **Process String with Special Operations I** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/process-string-with-special-operations-i/) | [Local Solution](../../problems/3612-process-string-with-special-operations-i/) |
 | **Process String with Special Operations II** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/process-string-with-special-operations-ii/) | [Local Solution](../../problems/3614-process-string-with-special-operations-ii/) |
+| **Replace Elements in an Array** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | [Local Solution](../../problems/2295-replace-elements-in-an-array/) |
+| **Resulting String After Adjacent Removals** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [Local Solution](../../problems/3561-resulting-string-after-adjacent-removals/) |
 | **Reverse Degree of a String** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/reverse-degree-of-a-string/) | [Local Solution](../../problems/3498-reverse-degree-of-a-string/) |
 | **Robot Return to Origin** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/robot-return-to-origin/) | [Local Solution](../../problems/0657-robot-return-to-origin/) |
 | **Score Validator** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/score-validator/) | [Local Solution](../../problems/3921-score-validator/) |

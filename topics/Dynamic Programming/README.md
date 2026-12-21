@@ -2,11 +2,12 @@
 
 This page contains all problems categorized under the **Dynamic Programming** topic.
 
-## Solved Problems (41)
+## Solved Problems (42)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **Best Time to Buy and Sell Stock** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [Local Solution](../../problems/0121-best-time-to-buy-and-sell-stock/) |
+| **Check if an Original String Exists Given Two Encoded Strings** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | [Local Solution](../../problems/2060-check-if-an-original-string-exists-given-two-encoded-strings/) |
 | **Climbing Stairs** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/climbing-stairs/) | [Local Solution](../../problems/0070-climbing-stairs/) |
 | **Climbing Stairs II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/climbing-stairs-ii/) | [Local Solution](../../problems/3693-climbing-stairs-ii/) |
 | **Count Fertile Pyramids in a Land** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | [Local Solution](../../problems/2088-count-fertile-pyramids-in-a-land/) |

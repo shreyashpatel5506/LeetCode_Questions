@@ -1,5 +1,13 @@
 [
   {
+    "id": "2060",
+    "title": "Check if an Original String Exists Given Two Encoded Strings",
+    "difficulty": "Hard",
+    "language": "java",
+    "acceptanceDate": "2026-12-21T16:08:25.000Z",
+    "slug": "check-if-an-original-string-exists-given-two-encoded-strings"
+  },
+  {
     "id": "2104",
     "title": "Sum of Subarray Ranges",
     "difficulty": "Medium",
@@ -70,13 +78,5 @@
     "language": "java",
     "acceptanceDate": "2026-12-12T04:57:30.000Z",
     "slug": "maximum-product-of-three-elements-after-one-replacement"
-  },
-  {
-    "id": "3983",
-    "title": "Subsequence After One Replacement",
-    "difficulty": "Medium",
-    "language": "java",
-    "acceptanceDate": "2026-12-11T04:39:52.000Z",
-    "slug": "subsequence-after-one-replacement"
   }
 ]

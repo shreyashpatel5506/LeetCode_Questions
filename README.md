@@ -13,7 +13,7 @@ This portfolio is automatically updated by a **custom, native Node.js pipeline**
 | **Sync Engine** | 🟢 Active |
 | **Actions Workflows** | 6 Pipelines (Sync, Stats, README, Topics, Validate, Cleanup) |
 | **Third-Party Libraries** | None (100% Native Node.js & ES Modules) |
-| **Latest Synchronization** | `Dec 21, 2026, 9:17 AM (UTC)` |
+| **Latest Synchronization** | `Dec 21, 2026, 11:42 PM (UTC)` |
 | **Workflow Status** | [![Sync](https://github.com/shreyashpatel5506/LeetCode_Questions/actions/workflows/sync.yml/badge.svg)](https://github.com/shreyashpatel5506/LeetCode_Questions/actions/workflows/sync.yml) |
 
 ---
@@ -25,15 +25,15 @@ We focus on writing high-quality, optimal solutions across all difficulties:
 
 | Difficulty | Solved Count | Percentage | Visualization |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | **294** | 57.5% | `██████` |
+| 🟢 **Easy** | **294** | 57.4% | `██████` |
 | 🟡 **Medium** | **176** | 34.4% | `███` |
-| 🔴 **Hard** | **41** | 8.0% | `█` |
-| **Total Solved** | **511** | **100%** | |
+| 🔴 **Hard** | **42** | 8.2% | `█` |
+| **Total Solved** | **512** | **100%** | |
 
 ### Top Languages Used
 | Language | Count | Percentage |
 | :--- | :---: | :---: |
-| `java` | 365 | 71.4% |
+| `java` | 366 | 71.5% |
 | `mysql` | 70 | 13.7% |
 | `javascript` | 50 | 9.8% |
 | `python3` | 19 | 3.7% |
@@ -50,9 +50,9 @@ Each problem in this portfolio is linked to one or more conceptual topics. You c
 
 | | | |
 | :--- | :--- | :--- |
-| 📁 [**Array**](topics/Array/) (`229`) | 📁 [**Math**](topics/Math/) (`119`) | 📁 [**String**](topics/String/) (`101`) |
+| 📁 [**Array**](topics/Array/) (`229`) | 📁 [**Math**](topics/Math/) (`119`) | 📁 [**String**](topics/String/) (`102`) |
 | 📁 [**Hash Table**](topics/Hash%20Table/) (`77`) | 📁 [**Database**](topics/Database/) (`68`) | 📁 [**Sorting**](topics/Sorting/) (`57`) |
-| 📁 [**Dynamic Programming**](topics/Dynamic%20Programming/) (`41`) | 📁 [**Simulation**](topics/Simulation/) (`40`) | 📁 [**Greedy**](topics/Greedy/) (`36`) |
+| 📁 [**Dynamic Programming**](topics/Dynamic%20Programming/) (`42`) | 📁 [**Simulation**](topics/Simulation/) (`40`) | 📁 [**Greedy**](topics/Greedy/) (`36`) |
 | 📁 [**Two Pointers**](topics/Two%20Pointers/) (`33`) | 📁 [**Bit Manipulation**](topics/Bit%20Manipulation/) (`33`) | 📁 [**Binary Search**](topics/Binary%20Search/) (`32`) |
 | 📁 [**Counting**](topics/Counting/) (`28`) | 📁 [**Matrix**](topics/Matrix/) (`21`) | 📁 [**Prefix Sum**](topics/Prefix%20Sum/) (`20`) |
 | 📁 [**Number Theory**](topics/Number%20Theory/) (`16`) | 📁 [**Stack**](topics/Stack/) (`15`) | 📁 [**Depth-First Search**](topics/Depth-First%20Search/) (`13`) |
@@ -84,6 +84,7 @@ Here are the last 10 problems I solved, synchronized directly from my LeetCode h
 
 | ID | Title | Difficulty | Language | Acceptance Date | Solution |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2060 | [Check if an Original String Exists Given Two Encoded Strings](#) | `Hard` | `java` | 2026-12-21 | [Local Code](problems/2060-check-if-an-original-string-exists-given-two-encoded-strings/) |
 | 2104 | [Sum of Subarray Ranges](#) | `Medium` | `java` | 2026-12-20 | [Local Code](problems/2104-sum-of-subarray-ranges/) |
 | 1961 | [Check If String Is a Prefix of Array](#) | `Easy` | `java` | 2026-12-19 | [Local Code](problems/1961-check-if-string-is-a-prefix-of-array/) |
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](#) | `Hard` | `java` | 2026-12-18 | [Local Code](problems/3500-minimum-cost-to-divide-array-into-subarrays/) |
@@ -93,7 +94,6 @@ Here are the last 10 problems I solved, synchronized directly from my LeetCode h
 | 2088 | [Count Fertile Pyramids in a Land](#) | `Hard` | `java` | 2026-12-14 | [Local Code](problems/2088-count-fertile-pyramids-in-a-land/) |
 | 1844 | [Replace All Digits with Characters](#) | `Easy` | `java` | 2026-12-13 | [Local Code](problems/1844-replace-all-digits-with-characters/) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](#) | `Medium` | `java` | 2026-12-12 | [Local Code](problems/3732-maximum-product-of-three-elements-after-one-replacement/) |
-| 3983 | [Subsequence After One Replacement](#) | `Medium` | `java` | 2026-12-11 | [Local Code](problems/3983-subsequence-after-one-replacement/) |
 
 ---
 

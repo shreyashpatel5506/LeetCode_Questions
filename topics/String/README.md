@@ -2,13 +2,14 @@
 
 This page contains all problems categorized under the **String** topic.
 
-## Solved Problems (101)
+## Solved Problems (102)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **Add Binary** | `Easy` | `python3` | [LeetCode](https://leetcode.com/problems/add-binary/) | [Local Solution](../../problems/0067-add-binary/) |
 | **Calculate Digit Sum of a String** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | [Local Solution](../../problems/2243-calculate-digit-sum-of-a-string/) |
 | **Check if All A's Appears Before All B's** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | [Local Solution](../../problems/2124-check-if-all-as-appears-before-all-bs/) |
+| **Check if an Original String Exists Given Two Encoded Strings** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | [Local Solution](../../problems/2060-check-if-an-original-string-exists-given-two-encoded-strings/) |
 | **Check If Digits Are Equal in String After Operations I** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-digits-are-equal-in-string-after-operations-i/) | [Local Solution](../../problems/3461-check-if-digits-are-equal-in-string-after-operations-i/) |
 | **Check if Number Has Equal Digit Count and Digit Value** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-number-has-equal-digit-count-and-digit-value/) | [Local Solution](../../problems/2283-check-if-number-has-equal-digit-count-and-digit-value/) |
 | **Check if One String Swap Can Make Strings Equal** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-if-one-string-swap-can-make-strings-equal/) | [Local Solution](../../problems/1790-check-if-one-string-swap-can-make-strings-equal/) |

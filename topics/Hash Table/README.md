@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Hash Table** topic.
 
-## Solved Problems (77)
+## Solved Problems (78)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -50,6 +50,7 @@ This page contains all problems categorized under the **Hash Table** topic.
 | **Maximum Number of Words You Can Type** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-words-you-can-type/) | [Local Solution](../../problems/1935-maximum-number-of-words-you-can-type/) |
 | **Minimum Absolute Distance Between Mirror Pairs** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs/) | [Local Solution](../../problems/3761-minimum-absolute-distance-between-mirror-pairs/) |
 | **Minimum Common Value** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-common-value/) | [Local Solution](../../problems/2540-minimum-common-value/) |
+| **Minimum Deletions for At Most K Distinct Characters** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [Local Solution](../../problems/3545-minimum-deletions-for-at-most-k-distinct-characters/) |
 | **Minimum Distance Between Three Equal Elements I** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-i/) | [Local Solution](../../problems/3740-minimum-distance-between-three-equal-elements-i/) |
 | **Minimum Distance Between Three Equal Elements II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/) | [Local Solution](../../problems/3741-minimum-distance-between-three-equal-elements-ii/) |
 | **Minimum Jumps to Reach End via Prime Teleportation** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/) | [Local Solution](../../problems/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) |

@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Counting** topic.
 
-## Solved Problems (28)
+## Solved Problems (29)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -22,6 +22,7 @@ This page contains all problems categorized under the **Counting** topic.
 | **Maximum Number of Balls in a Box** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-balls-in-a-box/) | [Local Solution](../../problems/1742-maximum-number-of-balls-in-a-box/) |
 | **Maximum Number of Pairs in Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-pairs-in-array/) | [Local Solution](../../problems/2341-maximum-number-of-pairs-in-array/) |
 | **Maximum Population Year** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-population-year/) | [Local Solution](../../problems/1854-maximum-population-year/) |
+| **Minimum Deletions for At Most K Distinct Characters** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [Local Solution](../../problems/3545-minimum-deletions-for-at-most-k-distinct-characters/) |
 | **Minimum Number of Pushes to Type Word II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | [Local Solution](../../problems/3016-minimum-number-of-pushes-to-type-word-ii/) |
 | **Most Frequent Even Element** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/most-frequent-even-element/) | [Local Solution](../../problems/2404-most-frequent-even-element/) |
 | **Number of Good Pairs** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/number-of-good-pairs/) | [Local Solution](../../problems/1512-number-of-good-pairs/) |

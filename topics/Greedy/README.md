@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Greedy** topic.
 
-## Solved Problems (36)
+## Solved Problems (37)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -29,6 +29,7 @@ This page contains all problems categorized under the **Greedy** topic.
 | **Minimum Cost of Buying Candies With Discount** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/) | [Local Solution](../../problems/2144-minimum-cost-of-buying-candies-with-discount/) |
 | **Minimum Cost to Acquire Required Items** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | [Local Solution](../../problems/3789-minimum-cost-to-acquire-required-items/) |
 | **Minimum Cost to Move Between Indices** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-cost-to-move-between-indices/) | [Local Solution](../../problems/3919-minimum-cost-to-move-between-indices/) |
+| **Minimum Deletions for At Most K Distinct Characters** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [Local Solution](../../problems/3545-minimum-deletions-for-at-most-k-distinct-characters/) |
 | **Minimum Initial Energy to Finish Tasks** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks/) | [Local Solution](../../problems/1665-minimum-initial-energy-to-finish-tasks/) |
 | **Minimum Insertions to Balance a Parentheses String** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | [Local Solution](../../problems/1541-minimum-insertions-to-balance-a-parentheses-string/) |
 | **Minimum Money Required Before Transactions** | `Hard` | `javascript` | [LeetCode](https://leetcode.com/problems/minimum-money-required-before-transactions/) | [Local Solution](../../problems/2412-minimum-money-required-before-transactions/) |

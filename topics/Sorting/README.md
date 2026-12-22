@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Sorting** topic.
 
-## Solved Problems (57)
+## Solved Problems (58)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -36,6 +36,7 @@ This page contains all problems categorized under the **Sorting** topic.
 | **Merge Intervals** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/merge-intervals/) | [Local Solution](../../problems/0056-merge-intervals/) |
 | **Merge Sorted Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/merge-sorted-array/) | [Local Solution](../../problems/0088-merge-sorted-array/) |
 | **Minimum Cost of Buying Candies With Discount** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/) | [Local Solution](../../problems/2144-minimum-cost-of-buying-candies-with-discount/) |
+| **Minimum Deletions for At Most K Distinct Characters** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [Local Solution](../../problems/3545-minimum-deletions-for-at-most-k-distinct-characters/) |
 | **Minimum Initial Energy to Finish Tasks** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks/) | [Local Solution](../../problems/1665-minimum-initial-energy-to-finish-tasks/) |
 | **Minimum Money Required Before Transactions** | `Hard` | `javascript` | [LeetCode](https://leetcode.com/problems/minimum-money-required-before-transactions/) | [Local Solution](../../problems/2412-minimum-money-required-before-transactions/) |
 | **Minimum Moves to Equal Array Elements II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | [Local Solution](../../problems/0462-minimum-moves-to-equal-array-elements-ii/) |

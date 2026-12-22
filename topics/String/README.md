@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **String** topic.
 
-## Solved Problems (102)
+## Solved Problems (103)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,6 +59,7 @@ This page contains all problems categorized under the **String** topic.
 | **Merge Strings Alternately** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/merge-strings-alternately/) | [Local Solution](../../problems/1768-merge-strings-alternately/) |
 | **Minimum Add to Make Parentheses Valid** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | [Local Solution](../../problems/0921-minimum-add-to-make-parentheses-valid/) |
 | **Minimum Changes to Make K Semi-palindromes** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | [Local Solution](../../problems/2911-minimum-changes-to-make-k-semi-palindromes/) |
+| **Minimum Deletions for At Most K Distinct Characters** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [Local Solution](../../problems/3545-minimum-deletions-for-at-most-k-distinct-characters/) |
 | **Minimum Distance to Type a Word Using Two Fingers** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/minimum-distance-to-type-a-word-using-two-fingers/) | [Local Solution](../../problems/1320-minimum-distance-to-type-a-word-using-two-fingers/) |
 | **Minimum Insertions to Balance a Parentheses String** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | [Local Solution](../../problems/1541-minimum-insertions-to-balance-a-parentheses-string/) |
 | **Minimum Number of Changes to Make Binary String Beautiful** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | [Local Solution](../../problems/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) |

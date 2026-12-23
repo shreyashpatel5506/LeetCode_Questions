@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **String** topic.
 
-## Solved Problems (103)
+## Solved Problems (104)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -101,6 +101,7 @@ This page contains all problems categorized under the **String** topic.
 | **Subsequence After One Replacement** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | [Local Solution](../../problems/3983-subsequence-after-one-replacement/) |
 | **Sum of Digits of String After Convert** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/sum-of-digits-of-string-after-convert/) | [Local Solution](../../problems/1945-sum-of-digits-of-string-after-convert/) |
 | **Top K Frequent Words** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/top-k-frequent-words/) | [Local Solution](../../problems/0692-top-k-frequent-words/) |
+| **Total Appeal of A String** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/) | [Local Solution](../../problems/2262-total-appeal-of-a-string/) |
 | **Traffic Signal Color** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | [Local Solution](../../problems/3894-traffic-signal-color/) |
 | **Unique Email Addresses** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/unique-email-addresses/) | [Local Solution](../../problems/0929-unique-email-addresses/) |
 | **Valid Anagram** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/valid-anagram/) | [Local Solution](../../problems/0242-valid-anagram/) |

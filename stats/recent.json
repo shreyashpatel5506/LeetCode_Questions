@@ -1,5 +1,13 @@
 [
   {
+    "id": "2262",
+    "title": "Total Appeal of A String",
+    "difficulty": "Hard",
+    "language": "java",
+    "acceptanceDate": "2026-12-23T16:13:19.000Z",
+    "slug": "total-appeal-of-a-string"
+  },
+  {
     "id": "3545",
     "title": "Minimum Deletions for At Most K Distinct Characters",
     "difficulty": "Easy",
@@ -70,13 +78,5 @@
     "language": "java",
     "acceptanceDate": "2026-12-14T08:57:42.000Z",
     "slug": "count-fertile-pyramids-in-a-land"
-  },
-  {
-    "id": "1844",
-    "title": "Replace All Digits with Characters",
-    "difficulty": "Easy",
-    "language": "java",
-    "acceptanceDate": "2026-12-13T04:16:47.000Z",
-    "slug": "replace-all-digits-with-characters"
   }
 ]

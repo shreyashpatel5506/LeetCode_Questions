@@ -13,7 +13,7 @@ This portfolio is automatically updated by a **custom, native Node.js pipeline**
 | **Sync Engine** | 🟢 Active |
 | **Actions Workflows** | 6 Pipelines (Sync, Stats, README, Topics, Validate, Cleanup) |
 | **Third-Party Libraries** | None (100% Native Node.js & ES Modules) |
-| **Latest Synchronization** | `Dec 23, 2026, 8:56 AM (UTC)` |
+| **Latest Synchronization** | `Dec 23, 2026, 10:00 PM (UTC)` |
 | **Workflow Status** | [![Sync](https://github.com/shreyashpatel5506/LeetCode_Questions/actions/workflows/sync.yml/badge.svg)](https://github.com/shreyashpatel5506/LeetCode_Questions/actions/workflows/sync.yml) |
 
 ---
@@ -25,15 +25,15 @@ We focus on writing high-quality, optimal solutions across all difficulties:
 
 | Difficulty | Solved Count | Percentage | Visualization |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | **295** | 57.5% | `██████` |
-| 🟡 **Medium** | **176** | 34.3% | `███` |
-| 🔴 **Hard** | **42** | 8.2% | `█` |
-| **Total Solved** | **513** | **100%** | |
+| 🟢 **Easy** | **295** | 57.4% | `██████` |
+| 🟡 **Medium** | **176** | 34.2% | `███` |
+| 🔴 **Hard** | **43** | 8.4% | `█` |
+| **Total Solved** | **514** | **100%** | |
 
 ### Top Languages Used
 | Language | Count | Percentage |
 | :--- | :---: | :---: |
-| `java` | 367 | 71.5% |
+| `java` | 368 | 71.6% |
 | `mysql` | 70 | 13.6% |
 | `javascript` | 50 | 9.7% |
 | `python3` | 19 | 3.7% |
@@ -50,9 +50,9 @@ Each problem in this portfolio is linked to one or more conceptual topics. You c
 
 | | | |
 | :--- | :--- | :--- |
-| 📁 [**Array**](topics/Array/) (`229`) | 📁 [**Math**](topics/Math/) (`119`) | 📁 [**String**](topics/String/) (`103`) |
-| 📁 [**Hash Table**](topics/Hash%20Table/) (`78`) | 📁 [**Database**](topics/Database/) (`68`) | 📁 [**Sorting**](topics/Sorting/) (`58`) |
-| 📁 [**Dynamic Programming**](topics/Dynamic%20Programming/) (`42`) | 📁 [**Simulation**](topics/Simulation/) (`40`) | 📁 [**Greedy**](topics/Greedy/) (`37`) |
+| 📁 [**Array**](topics/Array/) (`229`) | 📁 [**Math**](topics/Math/) (`119`) | 📁 [**String**](topics/String/) (`104`) |
+| 📁 [**Hash Table**](topics/Hash%20Table/) (`79`) | 📁 [**Database**](topics/Database/) (`68`) | 📁 [**Sorting**](topics/Sorting/) (`58`) |
+| 📁 [**Dynamic Programming**](topics/Dynamic%20Programming/) (`43`) | 📁 [**Simulation**](topics/Simulation/) (`40`) | 📁 [**Greedy**](topics/Greedy/) (`37`) |
 | 📁 [**Two Pointers**](topics/Two%20Pointers/) (`33`) | 📁 [**Bit Manipulation**](topics/Bit%20Manipulation/) (`33`) | 📁 [**Binary Search**](topics/Binary%20Search/) (`32`) |
 | 📁 [**Counting**](topics/Counting/) (`29`) | 📁 [**Matrix**](topics/Matrix/) (`21`) | 📁 [**Prefix Sum**](topics/Prefix%20Sum/) (`20`) |
 | 📁 [**Number Theory**](topics/Number%20Theory/) (`16`) | 📁 [**Stack**](topics/Stack/) (`15`) | 📁 [**Depth-First Search**](topics/Depth-First%20Search/) (`13`) |
@@ -84,6 +84,7 @@ Here are the last 10 problems I solved, synchronized directly from my LeetCode h
 
 | ID | Title | Difficulty | Language | Acceptance Date | Solution |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2262 | [Total Appeal of A String](#) | `Hard` | `java` | 2026-12-23 | [Local Code](problems/2262-total-appeal-of-a-string/) |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](#) | `Easy` | `java` | 2026-12-22 | [Local Code](problems/3545-minimum-deletions-for-at-most-k-distinct-characters/) |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](#) | `Hard` | `java` | 2026-12-21 | [Local Code](problems/2060-check-if-an-original-string-exists-given-two-encoded-strings/) |
 | 2104 | [Sum of Subarray Ranges](#) | `Medium` | `java` | 2026-12-20 | [Local Code](problems/2104-sum-of-subarray-ranges/) |
@@ -93,7 +94,6 @@ Here are the last 10 problems I solved, synchronized directly from my LeetCode h
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](#) | `Medium` | `java` | 2026-12-16 | [Local Code](problems/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) |
 | 1992 | [Find All Groups of Farmland](#) | `Medium` | `java` | 2026-12-15 | [Local Code](problems/1992-find-all-groups-of-farmland/) |
 | 2088 | [Count Fertile Pyramids in a Land](#) | `Hard` | `java` | 2026-12-14 | [Local Code](problems/2088-count-fertile-pyramids-in-a-land/) |
-| 1844 | [Replace All Digits with Characters](#) | `Easy` | `java` | 2026-12-13 | [Local Code](problems/1844-replace-all-digits-with-characters/) |
 
 ---
 

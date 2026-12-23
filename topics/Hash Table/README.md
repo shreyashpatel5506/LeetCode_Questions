@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Hash Table** topic.
 
-## Solved Problems (78)
+## Solved Problems (79)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -81,6 +81,7 @@ This page contains all problems categorized under the **Hash Table** topic.
 | **Toggle Light Bulbs** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | [Local Solution](../../problems/3842-toggle-light-bulbs/) |
 | **Top K Frequent Elements** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/top-k-frequent-elements/) | [Local Solution](../../problems/0347-top-k-frequent-elements/) |
 | **Top K Frequent Words** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/top-k-frequent-words/) | [Local Solution](../../problems/0692-top-k-frequent-words/) |
+| **Total Appeal of A String** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/) | [Local Solution](../../problems/2262-total-appeal-of-a-string/) |
 | **Two Sum** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/two-sum/) | [Local Solution](../../problems/0001-two-sum/) |
 | **Unique Email Addresses** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/unique-email-addresses/) | [Local Solution](../../problems/0929-unique-email-addresses/) |
 | **Valid Anagram** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/valid-anagram/) | [Local Solution](../../problems/0242-valid-anagram/) |

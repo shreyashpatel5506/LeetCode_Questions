@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Dynamic Programming** topic.
 
-## Solved Problems (42)
+## Solved Problems (43)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -43,6 +43,7 @@ This page contains all problems categorized under the **Dynamic Programming** to
 | **Rotated Digits** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/rotated-digits/) | [Local Solution](../../problems/0788-rotated-digits/) |
 | **Soup Servings** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/soup-servings/) | [Local Solution](../../problems/0808-soup-servings/) |
 | **Split Array Largest Sum** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/split-array-largest-sum/) | [Local Solution](../../problems/0410-split-array-largest-sum/) |
+| **Total Appeal of A String** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/) | [Local Solution](../../problems/2262-total-appeal-of-a-string/) |
 | **Total Waviness of Numbers in Range I** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/total-waviness-of-numbers-in-range-i/) | [Local Solution](../../problems/3751-total-waviness-of-numbers-in-range-i/) |
 | **Total Waviness of Numbers in Range II** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/total-waviness-of-numbers-in-range-ii/) | [Local Solution](../../problems/3753-total-waviness-of-numbers-in-range-ii/) |
 | **Twisted Mirror Path Count** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/twisted-mirror-path-count/) | [Local Solution](../../problems/3665-twisted-mirror-path-count/) |

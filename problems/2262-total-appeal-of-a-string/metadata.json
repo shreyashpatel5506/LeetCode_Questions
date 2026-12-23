@@ -1,0 +1,16 @@
+{
+  "id": "2262",
+  "title": "Total Appeal of A String",
+  "difficulty": "Hard",
+  "topics": [
+    "Hash Table",
+    "String",
+    "Dynamic Programming"
+  ],
+  "language": "java",
+  "slug": "total-appeal-of-a-string",
+  "acceptanceDate": "2026-12-23T16:13:19.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+  "submissionId": 2223431453,
+  "lastUpdated": "2026-12-23T22:00:26.428Z"
+}

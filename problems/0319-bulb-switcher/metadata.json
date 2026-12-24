@@ -1,0 +1,15 @@
+{
+  "id": "0319",
+  "title": "Bulb Switcher",
+  "difficulty": "Medium",
+  "topics": [
+    "Math",
+    "Brainteaser"
+  ],
+  "language": "java",
+  "slug": "bulb-switcher",
+  "acceptanceDate": "2026-12-24T16:43:24.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher/",
+  "submissionId": 2224119797,
+  "lastUpdated": "2026-12-24T22:04:25.840Z"
+}

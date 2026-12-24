@@ -1,5 +1,13 @@
 [
   {
+    "id": "0319",
+    "title": "Bulb Switcher",
+    "difficulty": "Medium",
+    "language": "java",
+    "acceptanceDate": "2026-12-24T16:43:24.000Z",
+    "slug": "bulb-switcher"
+  },
+  {
     "id": "2262",
     "title": "Total Appeal of A String",
     "difficulty": "Hard",
@@ -70,13 +78,5 @@
     "language": "java",
     "acceptanceDate": "2026-12-15T04:35:10.000Z",
     "slug": "find-all-groups-of-farmland"
-  },
-  {
-    "id": "2088",
-    "title": "Count Fertile Pyramids in a Land",
-    "difficulty": "Hard",
-    "language": "java",
-    "acceptanceDate": "2026-12-14T08:57:42.000Z",
-    "slug": "count-fertile-pyramids-in-a-land"
   }
 ]

@@ -13,7 +13,7 @@ This portfolio is automatically updated by a **custom, native Node.js pipeline**
 | **Sync Engine** | 🟢 Active |
 | **Actions Workflows** | 6 Pipelines (Sync, Stats, README, Topics, Validate, Cleanup) |
 | **Third-Party Libraries** | None (100% Native Node.js & ES Modules) |
-| **Latest Synchronization** | `Dec 24, 2026, 9:02 AM (UTC)` |
+| **Latest Synchronization** | `Dec 24, 2026, 10:04 PM (UTC)` |
 | **Workflow Status** | [![Sync](https://github.com/shreyashpatel5506/LeetCode_Questions/actions/workflows/sync.yml/badge.svg)](https://github.com/shreyashpatel5506/LeetCode_Questions/actions/workflows/sync.yml) |
 
 ---
@@ -25,15 +25,15 @@ We focus on writing high-quality, optimal solutions across all difficulties:
 
 | Difficulty | Solved Count | Percentage | Visualization |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | **295** | 57.4% | `██████` |
-| 🟡 **Medium** | **176** | 34.2% | `███` |
-| 🔴 **Hard** | **43** | 8.4% | `█` |
-| **Total Solved** | **514** | **100%** | |
+| 🟢 **Easy** | **295** | 57.3% | `██████` |
+| 🟡 **Medium** | **177** | 34.4% | `███` |
+| 🔴 **Hard** | **43** | 8.3% | `█` |
+| **Total Solved** | **515** | **100%** | |
 
 ### Top Languages Used
 | Language | Count | Percentage |
 | :--- | :---: | :---: |
-| `java` | 368 | 71.6% |
+| `java` | 369 | 71.7% |
 | `mysql` | 70 | 13.6% |
 | `javascript` | 50 | 9.7% |
 | `python3` | 19 | 3.7% |
@@ -50,7 +50,7 @@ Each problem in this portfolio is linked to one or more conceptual topics. You c
 
 | | | |
 | :--- | :--- | :--- |
-| 📁 [**Array**](topics/Array/) (`229`) | 📁 [**Math**](topics/Math/) (`119`) | 📁 [**String**](topics/String/) (`104`) |
+| 📁 [**Array**](topics/Array/) (`229`) | 📁 [**Math**](topics/Math/) (`120`) | 📁 [**String**](topics/String/) (`104`) |
 | 📁 [**Hash Table**](topics/Hash%20Table/) (`79`) | 📁 [**Database**](topics/Database/) (`68`) | 📁 [**Sorting**](topics/Sorting/) (`58`) |
 | 📁 [**Dynamic Programming**](topics/Dynamic%20Programming/) (`43`) | 📁 [**Simulation**](topics/Simulation/) (`40`) | 📁 [**Greedy**](topics/Greedy/) (`37`) |
 | 📁 [**Two Pointers**](topics/Two%20Pointers/) (`33`) | 📁 [**Bit Manipulation**](topics/Bit%20Manipulation/) (`33`) | 📁 [**Binary Search**](topics/Binary%20Search/) (`32`) |
@@ -66,15 +66,15 @@ Each problem in this portfolio is linked to one or more conceptual topics. You c
 | 📁 [**Counting Sort**](topics/Counting%20Sort/) (`3`) | 📁 [**Backtracking**](topics/Backtracking/) (`2`) | 📁 [**Interactive**](topics/Interactive/) (`2`) |
 | 📁 [**Queue**](topics/Queue/) (`2`) | 📁 [**Probability and Statistics**](topics/Probability%20and%20Statistics/) (`2`) | 📁 [**Game Theory**](topics/Game%20Theory/) (`2`) |
 | 📁 [**Ordered Set**](topics/Ordered%20Set/) (`2`) | 📁 [**Monotonic Stack**](topics/Monotonic%20Stack/) (`2`) | 📁 [**BFS**](topics/BFS/) (`1`) |
-| 📁 [**Quickselect**](topics/Quickselect/) (`1`) | 📁 [**Rejection Sampling**](topics/Rejection%20Sampling/) (`1`) | 📁 [**Randomized**](topics/Randomized/) (`1`) |
-| 📁 [**Merge Sort**](topics/Merge%20Sort/) (`1`) | 📁 [**Radix Sort**](topics/Radix%20Sort/) (`1`) | 📁 [**Biconnected Component**](topics/Biconnected%20Component/) (`1`) |
-| 📁 [**Bridge (Graph)**](topics/Bridge%20(Graph)/) (`1`) | 📁 [**Least Common Multiple**](topics/Least%20Common%20Multiple/) (`1`) | 📁 [**Euclidean Algorithm**](topics/Euclidean%20Algorithm/) (`1`) |
-| 📁 [**Greatest Common Divisor**](topics/Greatest%20Common%20Divisor/) (`1`) | 📁 [**Inclusion-Exclusion Principle**](topics/Inclusion-Exclusion%20Principle/) (`1`) | 📁 [**Topological Sort**](topics/Topological%20Sort/) (`1`) |
-| 📁 [**Directed Acyclic Graph**](topics/Directed%20Acyclic%20Graph/) (`1`) | 📁 [**Data Stream**](topics/Data%20Stream/) (`1`) | 📁 [**Binary Search Tree**](topics/Binary%20Search%20Tree/) (`1`) |
-| 📁 [**Fermat's Little Theorem**](topics/Fermat's%20Little%20Theorem/) (`1`) | 📁 [**Eulerian Circuit**](topics/Eulerian%20Circuit/) (`1`) | 📁 [**Eulerian Path**](topics/Eulerian%20Path/) (`1`) |
-| 📁 [**Semi-Eulerian Graph**](topics/Semi-Eulerian%20Graph/) (`1`) | 📁 [**Monotonic Queue**](topics/Monotonic%20Queue/) (`1`) | 📁 [**Li Chao Tree**](topics/Li%20Chao%20Tree/) (`1`) |
-| 📁 [**Rolling Hash**](topics/Rolling%20Hash/) (`1`) | 📁 [**Suffix Array**](topics/Suffix%20Array/) (`1`) | 📁 [**Hash Function**](topics/Hash%20Function/) (`1`) |
-| 📁 [**Shortest Path**](topics/Shortest%20Path/) (`1`) |  |  |
+| 📁 [**Brainteaser**](topics/Brainteaser/) (`1`) | 📁 [**Quickselect**](topics/Quickselect/) (`1`) | 📁 [**Rejection Sampling**](topics/Rejection%20Sampling/) (`1`) |
+| 📁 [**Randomized**](topics/Randomized/) (`1`) | 📁 [**Merge Sort**](topics/Merge%20Sort/) (`1`) | 📁 [**Radix Sort**](topics/Radix%20Sort/) (`1`) |
+| 📁 [**Biconnected Component**](topics/Biconnected%20Component/) (`1`) | 📁 [**Bridge (Graph)**](topics/Bridge%20(Graph)/) (`1`) | 📁 [**Least Common Multiple**](topics/Least%20Common%20Multiple/) (`1`) |
+| 📁 [**Euclidean Algorithm**](topics/Euclidean%20Algorithm/) (`1`) | 📁 [**Greatest Common Divisor**](topics/Greatest%20Common%20Divisor/) (`1`) | 📁 [**Inclusion-Exclusion Principle**](topics/Inclusion-Exclusion%20Principle/) (`1`) |
+| 📁 [**Topological Sort**](topics/Topological%20Sort/) (`1`) | 📁 [**Directed Acyclic Graph**](topics/Directed%20Acyclic%20Graph/) (`1`) | 📁 [**Data Stream**](topics/Data%20Stream/) (`1`) |
+| 📁 [**Binary Search Tree**](topics/Binary%20Search%20Tree/) (`1`) | 📁 [**Fermat's Little Theorem**](topics/Fermat's%20Little%20Theorem/) (`1`) | 📁 [**Eulerian Circuit**](topics/Eulerian%20Circuit/) (`1`) |
+| 📁 [**Eulerian Path**](topics/Eulerian%20Path/) (`1`) | 📁 [**Semi-Eulerian Graph**](topics/Semi-Eulerian%20Graph/) (`1`) | 📁 [**Monotonic Queue**](topics/Monotonic%20Queue/) (`1`) |
+| 📁 [**Li Chao Tree**](topics/Li%20Chao%20Tree/) (`1`) | 📁 [**Rolling Hash**](topics/Rolling%20Hash/) (`1`) | 📁 [**Suffix Array**](topics/Suffix%20Array/) (`1`) |
+| 📁 [**Hash Function**](topics/Hash%20Function/) (`1`) | 📁 [**Shortest Path**](topics/Shortest%20Path/) (`1`) |  |
 
 ---
 
@@ -84,6 +84,7 @@ Here are the last 10 problems I solved, synchronized directly from my LeetCode h
 
 | ID | Title | Difficulty | Language | Acceptance Date | Solution |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 0319 | [Bulb Switcher](#) | `Medium` | `java` | 2026-12-24 | [Local Code](problems/0319-bulb-switcher/) |
 | 2262 | [Total Appeal of A String](#) | `Hard` | `java` | 2026-12-23 | [Local Code](problems/2262-total-appeal-of-a-string/) |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](#) | `Easy` | `java` | 2026-12-22 | [Local Code](problems/3545-minimum-deletions-for-at-most-k-distinct-characters/) |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](#) | `Hard` | `java` | 2026-12-21 | [Local Code](problems/2060-check-if-an-original-string-exists-given-two-encoded-strings/) |
@@ -93,7 +94,6 @@ Here are the last 10 problems I solved, synchronized directly from my LeetCode h
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](#) | `Medium` | `java` | 2026-12-17 | [Local Code](problems/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](#) | `Medium` | `java` | 2026-12-16 | [Local Code](problems/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) |
 | 1992 | [Find All Groups of Farmland](#) | `Medium` | `java` | 2026-12-15 | [Local Code](problems/1992-find-all-groups-of-farmland/) |
-| 2088 | [Count Fertile Pyramids in a Land](#) | `Hard` | `java` | 2026-12-14 | [Local Code](problems/2088-count-fertile-pyramids-in-a-land/) |
 
 ---
 

@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Math** topic.
 
-## Solved Problems (119)
+## Solved Problems (120)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -14,6 +14,7 @@ This page contains all problems categorized under the **Math** topic.
 | **Alternating Digit Sum** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/alternating-digit-sum/) | [Local Solution](../../problems/2544-alternating-digit-sum/) |
 | **Angle Between Hands of a Clock** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/angle-between-hands-of-a-clock/) | [Local Solution](../../problems/1344-angle-between-hands-of-a-clock/) |
 | **Average Value of Even Numbers That Are Divisible by Three** | `Easy` | `javascript` | [LeetCode](https://leetcode.com/problems/average-value-of-even-numbers-that-are-divisible-by-three/) | [Local Solution](../../problems/2455-average-value-of-even-numbers-that-are-divisible-by-three/) |
+| **Bulb Switcher** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | [Local Solution](../../problems/0319-bulb-switcher/) |
 | **Calculate Money in Leetcode Bank** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/calculate-money-in-leetcode-bank/) | [Local Solution](../../problems/1716-calculate-money-in-leetcode-bank/) |
 | **Categorize Box According to Criteria** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/categorize-box-according-to-criteria/) | [Local Solution](../../problems/2525-categorize-box-according-to-criteria/) |
 | **Check Divisibility by Digit Sum and Product** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/) | [Local Solution](../../problems/3622-check-divisibility-by-digit-sum-and-product/) |

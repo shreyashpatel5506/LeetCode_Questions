@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Bit Manipulation** topic.
 
-## Solved Problems (33)
+## Solved Problems (34)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -11,6 +11,7 @@ This page contains all problems categorized under the **Bit Manipulation** topic
 | **Binary Number with Alternating Bits** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/binary-number-with-alternating-bits/) | [Local Solution](../../problems/0693-binary-number-with-alternating-bits/) |
 | **Bitwise AND of Numbers Range** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/bitwise-and-of-numbers-range/) | [Local Solution](../../problems/0201-bitwise-and-of-numbers-range/) |
 | **Bitwise OR of Even Numbers in an Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/bitwise-or-of-even-numbers-in-an-array/) | [Local Solution](../../problems/3688-bitwise-or-of-even-numbers-in-an-array/) |
+| **Bulb Switcher II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/bulb-switcher-ii/) | [Local Solution](../../problems/0672-bulb-switcher-ii/) |
 | **Complement of Base 10 Integer** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/complement-of-base-10-integer/) | [Local Solution](../../problems/1009-complement-of-base-10-integer/) |
 | **Convert a Number to Hexadecimal** | `Easy` | `python3` | [LeetCode](https://leetcode.com/problems/convert-a-number-to-hexadecimal/) | [Local Solution](../../problems/0405-convert-a-number-to-hexadecimal/) |
 | **Count the Number of Consistent Strings** | `Easy` | `javascript` | [LeetCode](https://leetcode.com/problems/count-the-number-of-consistent-strings/) | [Local Solution](../../problems/1684-count-the-number-of-consistent-strings/) |

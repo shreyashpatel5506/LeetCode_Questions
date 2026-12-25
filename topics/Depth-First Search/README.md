@@ -2,10 +2,11 @@
 
 This page contains all problems categorized under the **Depth-First Search** topic.
 
-## Solved Problems (13)
+## Solved Problems (14)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Bulb Switcher II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/bulb-switcher-ii/) | [Local Solution](../../problems/0672-bulb-switcher-ii/) |
 | **Count Islands With Total Value Divisible by K** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | [Local Solution](../../problems/3619-count-islands-with-total-value-divisible-by-k/) |
 | **Count Servers that Communicate** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/count-servers-that-communicate/) | [Local Solution](../../problems/1267-count-servers-that-communicate/) |
 | **Critical Connections in a Network** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/critical-connections-in-a-network/) | [Local Solution](../../problems/1192-critical-connections-in-a-network/) |

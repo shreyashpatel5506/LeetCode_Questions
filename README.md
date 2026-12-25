@@ -13,7 +13,7 @@ This portfolio is automatically updated by a **custom, native Node.js pipeline**
 | **Sync Engine** | 🟢 Active |
 | **Actions Workflows** | 6 Pipelines (Sync, Stats, README, Topics, Validate, Cleanup) |
 | **Third-Party Libraries** | None (100% Native Node.js & ES Modules) |
-| **Latest Synchronization** | `Dec 25, 2026, 9:15 AM (UTC)` |
+| **Latest Synchronization** | `Dec 25, 2026, 10:00 PM (UTC)` |
 | **Workflow Status** | [![Sync](https://github.com/shreyashpatel5506/LeetCode_Questions/actions/workflows/sync.yml/badge.svg)](https://github.com/shreyashpatel5506/LeetCode_Questions/actions/workflows/sync.yml) |
 
 ---
@@ -25,15 +25,15 @@ We focus on writing high-quality, optimal solutions across all difficulties:
 
 | Difficulty | Solved Count | Percentage | Visualization |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | **295** | 57.3% | `██████` |
-| 🟡 **Medium** | **177** | 34.4% | `███` |
+| 🟢 **Easy** | **295** | 57.2% | `██████` |
+| 🟡 **Medium** | **178** | 34.5% | `███` |
 | 🔴 **Hard** | **43** | 8.3% | `█` |
-| **Total Solved** | **515** | **100%** | |
+| **Total Solved** | **516** | **100%** | |
 
 ### Top Languages Used
 | Language | Count | Percentage |
 | :--- | :---: | :---: |
-| `java` | 369 | 71.7% |
+| `java` | 370 | 71.7% |
 | `mysql` | 70 | 13.6% |
 | `javascript` | 50 | 9.7% |
 | `python3` | 19 | 3.7% |
@@ -50,13 +50,13 @@ Each problem in this portfolio is linked to one or more conceptual topics. You c
 
 | | | |
 | :--- | :--- | :--- |
-| 📁 [**Array**](topics/Array/) (`229`) | 📁 [**Math**](topics/Math/) (`120`) | 📁 [**String**](topics/String/) (`104`) |
+| 📁 [**Array**](topics/Array/) (`229`) | 📁 [**Math**](topics/Math/) (`121`) | 📁 [**String**](topics/String/) (`104`) |
 | 📁 [**Hash Table**](topics/Hash%20Table/) (`79`) | 📁 [**Database**](topics/Database/) (`68`) | 📁 [**Sorting**](topics/Sorting/) (`58`) |
 | 📁 [**Dynamic Programming**](topics/Dynamic%20Programming/) (`43`) | 📁 [**Simulation**](topics/Simulation/) (`40`) | 📁 [**Greedy**](topics/Greedy/) (`37`) |
-| 📁 [**Two Pointers**](topics/Two%20Pointers/) (`33`) | 📁 [**Bit Manipulation**](topics/Bit%20Manipulation/) (`33`) | 📁 [**Binary Search**](topics/Binary%20Search/) (`32`) |
+| 📁 [**Bit Manipulation**](topics/Bit%20Manipulation/) (`34`) | 📁 [**Two Pointers**](topics/Two%20Pointers/) (`33`) | 📁 [**Binary Search**](topics/Binary%20Search/) (`32`) |
 | 📁 [**Counting**](topics/Counting/) (`29`) | 📁 [**Matrix**](topics/Matrix/) (`21`) | 📁 [**Prefix Sum**](topics/Prefix%20Sum/) (`20`) |
-| 📁 [**Number Theory**](topics/Number%20Theory/) (`16`) | 📁 [**Stack**](topics/Stack/) (`15`) | 📁 [**Depth-First Search**](topics/Depth-First%20Search/) (`13`) |
-| 📁 [**Heap (Priority Queue)**](topics/Heap%20(Priority%20Queue)/) (`13`) | 📁 [**Breadth-First Search**](topics/Breadth-First%20Search/) (`12`) | 📁 [**Recursion**](topics/Recursion/) (`11`) |
+| 📁 [**Number Theory**](topics/Number%20Theory/) (`16`) | 📁 [**Stack**](topics/Stack/) (`15`) | 📁 [**Depth-First Search**](topics/Depth-First%20Search/) (`14`) |
+| 📁 [**Breadth-First Search**](topics/Breadth-First%20Search/) (`13`) | 📁 [**Heap (Priority Queue)**](topics/Heap%20(Priority%20Queue)/) (`13`) | 📁 [**Recursion**](topics/Recursion/) (`11`) |
 | 📁 [**Enumeration**](topics/Enumeration/) (`11`) | 📁 [**Divide and Conquer**](topics/Divide%20and%20Conquer/) (`10`) | 📁 [**Sliding Window**](topics/Sliding%20Window/) (`9`) |
 | 📁 [**Geometry**](topics/Geometry/) (`7`) | 📁 [**Union-Find**](topics/Union-Find/) (`7`) | 📁 [**Tree**](topics/Tree/) (`6`) |
 | 📁 [**Graph Theory**](topics/Graph%20Theory/) (`6`) | 📁 [**Bracket Sequences**](topics/Bracket%20Sequences/) (`6`) | 📁 [**Linked List**](topics/Linked%20List/) (`5`) |
@@ -84,6 +84,7 @@ Here are the last 10 problems I solved, synchronized directly from my LeetCode h
 
 | ID | Title | Difficulty | Language | Acceptance Date | Solution |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 0672 | [Bulb Switcher II](#) | `Medium` | `java` | 2026-12-25 | [Local Code](problems/0672-bulb-switcher-ii/) |
 | 0319 | [Bulb Switcher](#) | `Medium` | `java` | 2026-12-24 | [Local Code](problems/0319-bulb-switcher/) |
 | 2262 | [Total Appeal of A String](#) | `Hard` | `java` | 2026-12-23 | [Local Code](problems/2262-total-appeal-of-a-string/) |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](#) | `Easy` | `java` | 2026-12-22 | [Local Code](problems/3545-minimum-deletions-for-at-most-k-distinct-characters/) |
@@ -93,7 +94,6 @@ Here are the last 10 problems I solved, synchronized directly from my LeetCode h
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](#) | `Hard` | `java` | 2026-12-18 | [Local Code](problems/3500-minimum-cost-to-divide-array-into-subarrays/) |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](#) | `Medium` | `java` | 2026-12-17 | [Local Code](problems/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](#) | `Medium` | `java` | 2026-12-16 | [Local Code](problems/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) |
-| 1992 | [Find All Groups of Farmland](#) | `Medium` | `java` | 2026-12-15 | [Local Code](problems/1992-find-all-groups-of-farmland/) |
 
 ---
 

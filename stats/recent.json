@@ -1,5 +1,13 @@
 [
   {
+    "id": "0672",
+    "title": "Bulb Switcher II",
+    "difficulty": "Medium",
+    "language": "java",
+    "acceptanceDate": "2026-12-25T16:28:51.000Z",
+    "slug": "bulb-switcher-ii"
+  },
+  {
     "id": "0319",
     "title": "Bulb Switcher",
     "difficulty": "Medium",
@@ -70,13 +78,5 @@
     "language": "java",
     "acceptanceDate": "2026-12-16T09:36:40.000Z",
     "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element"
-  },
-  {
-    "id": "1992",
-    "title": "Find All Groups of Farmland",
-    "difficulty": "Medium",
-    "language": "java",
-    "acceptanceDate": "2026-12-15T04:35:10.000Z",
-    "slug": "find-all-groups-of-farmland"
   }
 ]

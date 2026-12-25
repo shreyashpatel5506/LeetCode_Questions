@@ -1,0 +1,17 @@
+{
+  "id": "0672",
+  "title": "Bulb Switcher II",
+  "difficulty": "Medium",
+  "topics": [
+    "Math",
+    "Bit Manipulation",
+    "Depth-First Search",
+    "Breadth-First Search"
+  ],
+  "language": "java",
+  "slug": "bulb-switcher-ii",
+  "acceptanceDate": "2026-12-25T16:28:51.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+  "submissionId": 2224680004,
+  "lastUpdated": "2026-12-25T22:00:27.293Z"
+}

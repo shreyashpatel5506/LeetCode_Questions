@@ -1,5 +1,13 @@
 [
   {
+    "id": "3530",
+    "title": "Maximum Profit from Valid Topological Order in DAG",
+    "difficulty": "Hard",
+    "language": "java",
+    "acceptanceDate": "2026-12-29T04:17:53.000Z",
+    "slug": "maximum-profit-from-valid-topological-order-in-dag"
+  },
+  {
     "id": "0672",
     "title": "Bulb Switcher II",
     "difficulty": "Medium",
@@ -70,13 +78,5 @@
     "language": "java",
     "acceptanceDate": "2026-12-17T03:34:37.000Z",
     "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element"
-  },
-  {
-    "id": "3738",
-    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
-    "difficulty": "Medium",
-    "language": "java",
-    "acceptanceDate": "2026-12-16T09:36:40.000Z",
-    "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element"
   }
 ]

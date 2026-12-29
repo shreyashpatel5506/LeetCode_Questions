@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Array** topic.
 
-## Solved Problems (229)
+## Solved Problems (230)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -118,6 +118,7 @@ This page contains all problems categorized under the **Array** topic.
 | **Maximum Product of Three Elements After One Replacement** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Local Solution](../../problems/3732-maximum-product-of-three-elements-after-one-replacement/) |
 | **Maximum Product of Three Numbers** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-numbers/) | [Local Solution](../../problems/0628-maximum-product-of-three-numbers/) |
 | **Maximum Product of Two Elements in an Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | [Local Solution](../../problems/1464-maximum-product-of-two-elements-in-an-array/) |
+| **Maximum Profit from Valid Topological Order in DAG** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | [Local Solution](../../problems/3530-maximum-profit-from-valid-topological-order-in-dag/) |
 | **Maximum Subarray** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-subarray/) | [Local Solution](../../problems/0053-maximum-subarray/) |
 | **Maximum Subarray With Equal Products** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | [Local Solution](../../problems/3411-maximum-subarray-with-equal-products/) |
 | **Maximum Total Subarray Value I** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-total-subarray-value-i/) | [Local Solution](../../problems/3689-maximum-total-subarray-value-i/) |

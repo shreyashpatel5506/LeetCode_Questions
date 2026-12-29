@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Dynamic Programming** topic.
 
-## Solved Problems (43)
+## Solved Problems (44)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -23,6 +23,7 @@ This page contains all problems categorized under the **Dynamic Programming** to
 | **Maximize Consecutive Elements in an Array After Modification** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) | [Local Solution](../../problems/3041-maximize-consecutive-elements-in-an-array-after-modification/) |
 | **Maximum Number of Items From Sale I** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [Local Solution](../../problems/3946-maximum-number-of-items-from-sale-i/) |
 | **Maximum Number of Jumps to Reach the Last Index** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-jumps-to-reach-the-last-index/) | [Local Solution](../../problems/2770-maximum-number-of-jumps-to-reach-the-last-index/) |
+| **Maximum Profit from Valid Topological Order in DAG** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | [Local Solution](../../problems/3530-maximum-profit-from-valid-topological-order-in-dag/) |
 | **Maximum Repeating Substring** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-repeating-substring/) | [Local Solution](../../problems/1668-maximum-repeating-substring/) |
 | **Maximum Subarray** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/maximum-subarray/) | [Local Solution](../../problems/0053-maximum-subarray/) |
 | **Minimum Changes to Make K Semi-palindromes** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | [Local Solution](../../problems/2911-minimum-changes-to-make-k-semi-palindromes/) |

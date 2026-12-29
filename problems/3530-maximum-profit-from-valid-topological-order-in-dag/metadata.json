@@ -1,0 +1,19 @@
+{
+  "id": "3530",
+  "title": "Maximum Profit from Valid Topological Order in DAG",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Bit Manipulation",
+    "Graph Theory",
+    "Topological Sort",
+    "Bitmask"
+  ],
+  "language": "java",
+  "slug": "maximum-profit-from-valid-topological-order-in-dag",
+  "acceptanceDate": "2026-12-29T04:17:53.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+  "submissionId": 2227075185,
+  "lastUpdated": "2026-12-29T09:47:45.789Z"
+}

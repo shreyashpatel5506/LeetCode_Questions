@@ -13,7 +13,7 @@ This portfolio is automatically updated by a **custom, native Node.js pipeline**
 | **Sync Engine** | 🟢 Active |
 | **Actions Workflows** | 6 Pipelines (Sync, Stats, README, Topics, Validate, Cleanup) |
 | **Third-Party Libraries** | None (100% Native Node.js & ES Modules) |
-| **Latest Synchronization** | `Dec 29, 2026, 10:45 PM (UTC)` |
+| **Latest Synchronization** | `Dec 30, 2026, 9:38 AM (UTC)` |
 | **Workflow Status** | [![Sync](https://github.com/shreyashpatel5506/LeetCode_Questions/actions/workflows/sync.yml/badge.svg)](https://github.com/shreyashpatel5506/LeetCode_Questions/actions/workflows/sync.yml) |
 
 ---
@@ -25,15 +25,15 @@ We focus on writing high-quality, optimal solutions across all difficulties:
 
 | Difficulty | Solved Count | Percentage | Visualization |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | **295** | 57.1% | `██████` |
+| 🟢 **Easy** | **296** | 57.1% | `██████` |
 | 🟡 **Medium** | **178** | 34.4% | `███` |
 | 🔴 **Hard** | **44** | 8.5% | `█` |
-| **Total Solved** | **517** | **100%** | |
+| **Total Solved** | **518** | **100%** | |
 
 ### Top Languages Used
 | Language | Count | Percentage |
 | :--- | :---: | :---: |
-| `java` | 371 | 71.8% |
+| `java` | 372 | 71.8% |
 | `mysql` | 70 | 13.5% |
 | `javascript` | 50 | 9.7% |
 | `python3` | 19 | 3.7% |
@@ -50,11 +50,11 @@ Each problem in this portfolio is linked to one or more conceptual topics. You c
 
 | | | |
 | :--- | :--- | :--- |
-| 📁 [**Array**](topics/Array/) (`230`) | 📁 [**Math**](topics/Math/) (`121`) | 📁 [**String**](topics/String/) (`104`) |
-| 📁 [**Hash Table**](topics/Hash%20Table/) (`79`) | 📁 [**Database**](topics/Database/) (`68`) | 📁 [**Sorting**](topics/Sorting/) (`58`) |
+| 📁 [**Array**](topics/Array/) (`231`) | 📁 [**Math**](topics/Math/) (`121`) | 📁 [**String**](topics/String/) (`105`) |
+| 📁 [**Hash Table**](topics/Hash%20Table/) (`80`) | 📁 [**Database**](topics/Database/) (`68`) | 📁 [**Sorting**](topics/Sorting/) (`58`) |
 | 📁 [**Dynamic Programming**](topics/Dynamic%20Programming/) (`44`) | 📁 [**Simulation**](topics/Simulation/) (`40`) | 📁 [**Greedy**](topics/Greedy/) (`37`) |
 | 📁 [**Bit Manipulation**](topics/Bit%20Manipulation/) (`35`) | 📁 [**Two Pointers**](topics/Two%20Pointers/) (`33`) | 📁 [**Binary Search**](topics/Binary%20Search/) (`32`) |
-| 📁 [**Counting**](topics/Counting/) (`29`) | 📁 [**Matrix**](topics/Matrix/) (`21`) | 📁 [**Prefix Sum**](topics/Prefix%20Sum/) (`20`) |
+| 📁 [**Counting**](topics/Counting/) (`30`) | 📁 [**Matrix**](topics/Matrix/) (`21`) | 📁 [**Prefix Sum**](topics/Prefix%20Sum/) (`20`) |
 | 📁 [**Number Theory**](topics/Number%20Theory/) (`16`) | 📁 [**Stack**](topics/Stack/) (`15`) | 📁 [**Depth-First Search**](topics/Depth-First%20Search/) (`14`) |
 | 📁 [**Breadth-First Search**](topics/Breadth-First%20Search/) (`13`) | 📁 [**Heap (Priority Queue)**](topics/Heap%20(Priority%20Queue)/) (`13`) | 📁 [**Recursion**](topics/Recursion/) (`11`) |
 | 📁 [**Enumeration**](topics/Enumeration/) (`11`) | 📁 [**Divide and Conquer**](topics/Divide%20and%20Conquer/) (`10`) | 📁 [**Sliding Window**](topics/Sliding%20Window/) (`9`) |
@@ -84,6 +84,7 @@ Here are the last 10 problems I solved, synchronized directly from my LeetCode h
 
 | ID | Title | Difficulty | Language | Acceptance Date | Solution |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2053 | [Kth Distinct String in an Array](#) | `Easy` | `java` | 2026-12-30 | [Local Code](problems/2053-kth-distinct-string-in-an-array/) |
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](#) | `Hard` | `java` | 2026-12-29 | [Local Code](problems/3530-maximum-profit-from-valid-topological-order-in-dag/) |
 | 0672 | [Bulb Switcher II](#) | `Medium` | `java` | 2026-12-25 | [Local Code](problems/0672-bulb-switcher-ii/) |
 | 0319 | [Bulb Switcher](#) | `Medium` | `java` | 2026-12-24 | [Local Code](problems/0319-bulb-switcher/) |
@@ -93,7 +94,6 @@ Here are the last 10 problems I solved, synchronized directly from my LeetCode h
 | 2104 | [Sum of Subarray Ranges](#) | `Medium` | `java` | 2026-12-20 | [Local Code](problems/2104-sum-of-subarray-ranges/) |
 | 1961 | [Check If String Is a Prefix of Array](#) | `Easy` | `java` | 2026-12-19 | [Local Code](problems/1961-check-if-string-is-a-prefix-of-array/) |
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](#) | `Hard` | `java` | 2026-12-18 | [Local Code](problems/3500-minimum-cost-to-divide-array-into-subarrays/) |
-| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](#) | `Medium` | `java` | 2026-12-17 | [Local Code](problems/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) |
 
 ---
 

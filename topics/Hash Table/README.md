@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Hash Table** topic.
 
-## Solved Problems (79)
+## Solved Problems (80)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -37,6 +37,7 @@ This page contains all problems categorized under the **Hash Table** topic.
 | **How Many Numbers Are Smaller Than the Current Number** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | [Local Solution](../../problems/1365-how-many-numbers-are-smaller-than-the-current-number/) |
 | **Jewels and Stones** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/jewels-and-stones/) | [Local Solution](../../problems/0771-jewels-and-stones/) |
 | **Jump Game IV** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/jump-game-iv/) | [Local Solution](../../problems/1345-jump-game-iv/) |
+| **Kth Distinct String in an Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | [Local Solution](../../problems/2053-kth-distinct-string-in-an-array/) |
 | **Largest Positive Integer That Exists With Its Negative** | `Easy` | `python3` | [LeetCode](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/) | [Local Solution](../../problems/2441-largest-positive-integer-that-exists-with-its-negative/) |
 | **Largest Substring Between Two Equal Characters** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/largest-substring-between-two-equal-characters/) | [Local Solution](../../problems/1624-largest-substring-between-two-equal-characters/) |
 | **Majority Element** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/majority-element/) | [Local Solution](../../problems/0169-majority-element/) |

@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Array** topic.
 
-## Solved Problems (230)
+## Solved Problems (231)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -85,6 +85,7 @@ This page contains all problems categorized under the **Array** topic.
 | **Jump Game IV** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/jump-game-iv/) | [Local Solution](../../problems/1345-jump-game-iv/) |
 | **Jump Game IX** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/jump-game-ix/) | [Local Solution](../../problems/3660-jump-game-ix/) |
 | **Jump Game V** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/jump-game-v/) | [Local Solution](../../problems/1340-jump-game-v/) |
+| **Kth Distinct String in an Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | [Local Solution](../../problems/2053-kth-distinct-string-in-an-array/) |
 | **Largest Positive Integer That Exists With Its Negative** | `Easy` | `python3` | [LeetCode](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/) | [Local Solution](../../problems/2441-largest-positive-integer-that-exists-with-its-negative/) |
 | **Largest Triangle Area** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/largest-triangle-area/) | [Local Solution](../../problems/0812-largest-triangle-area/) |
 | **Left and Right Sum Differences** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/left-and-right-sum-differences/) | [Local Solution](../../problems/2574-left-and-right-sum-differences/) |

@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **String** topic.
 
-## Solved Problems (104)
+## Solved Problems (105)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -47,6 +47,7 @@ This page contains all problems categorized under the **String** topic.
 | **Is Subsequence** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/is-subsequence/) | [Local Solution](../../problems/0392-is-subsequence/) |
 | **Jewels and Stones** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/jewels-and-stones/) | [Local Solution](../../problems/0771-jewels-and-stones/) |
 | **Jump Game VII** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/jump-game-vii/) | [Local Solution](../../problems/1871-jump-game-vii/) |
+| **Kth Distinct String in an Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | [Local Solution](../../problems/2053-kth-distinct-string-in-an-array/) |
 | **Largest Substring Between Two Equal Characters** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/largest-substring-between-two-equal-characters/) | [Local Solution](../../problems/1624-largest-substring-between-two-equal-characters/) |
 | **Length of Last Word** | `Easy` | `javascript` | [LeetCode](https://leetcode.com/problems/length-of-last-word/) | [Local Solution](../../problems/0058-length-of-last-word/) |
 | **Longest Common Prefix** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/longest-common-prefix/) | [Local Solution](../../problems/0014-longest-common-prefix/) |

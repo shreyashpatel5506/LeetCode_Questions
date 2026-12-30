@@ -2,7 +2,7 @@
 
 This page contains all problems categorized under the **Counting** topic.
 
-## Solved Problems (29)
+## Solved Problems (30)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -16,6 +16,7 @@ This page contains all problems categorized under the **Counting** topic.
 | **First Letter to Appear Twice** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/first-letter-to-appear-twice/) | [Local Solution](../../problems/2351-first-letter-to-appear-twice/) |
 | **First Unique Character in a String** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/first-unique-character-in-a-string/) | [Local Solution](../../problems/0387-first-unique-character-in-a-string/) |
 | **Furthest Point From Origin** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/furthest-point-from-origin/) | [Local Solution](../../problems/2833-furthest-point-from-origin/) |
+| **Kth Distinct String in an Array** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | [Local Solution](../../problems/2053-kth-distinct-string-in-an-array/) |
 | **Majority Element** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/majority-element/) | [Local Solution](../../problems/0169-majority-element/) |
 | **Majority Element II** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/majority-element-ii/) | [Local Solution](../../problems/0229-majority-element-ii/) |
 | **Maximum Number of Balloons** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/maximum-number-of-balloons/) | [Local Solution](../../problems/1189-maximum-number-of-balloons/) |

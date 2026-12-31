@@ -2,11 +2,12 @@
 
 This page contains all problems categorized under the **Graph Theory** topic.
 
-## Solved Problems (7)
+## Solved Problems (8)
 
 | Problem Name | Difficulty | Language | LeetCode Link | Solution Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **Critical Connections in a Network** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/critical-connections-in-a-network/) | [Local Solution](../../problems/1192-critical-connections-in-a-network/) |
+| **Find Center of Star Graph** | `Easy` | `java` | [LeetCode](https://leetcode.com/problems/find-center-of-star-graph/) | [Local Solution](../../problems/1791-find-center-of-star-graph/) |
 | **Maximum Profit from Valid Topological Order in DAG** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | [Local Solution](../../problems/3530-maximum-profit-from-valid-topological-order-in-dag/) |
 | **Number of Provinces** | `Medium` | `java` | [LeetCode](https://leetcode.com/problems/number-of-provinces/) | [Local Solution](../../problems/0547-number-of-provinces/) |
 | **Process Restricted Friend Requests** | `Hard` | `java` | [LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/) | [Local Solution](../../problems/2076-process-restricted-friend-requests/) |

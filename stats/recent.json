@@ -1,5 +1,13 @@
 [
   {
+    "id": "1791",
+    "title": "Find Center of Star Graph",
+    "difficulty": "Easy",
+    "language": "java",
+    "acceptanceDate": "2026-12-31T04:02:56.000Z",
+    "slug": "find-center-of-star-graph"
+  },
+  {
     "id": "2053",
     "title": "Kth Distinct String in an Array",
     "difficulty": "Easy",
@@ -70,13 +78,5 @@
     "language": "java",
     "acceptanceDate": "2026-12-19T05:32:06.000Z",
     "slug": "check-if-string-is-a-prefix-of-array"
-  },
-  {
-    "id": "3500",
-    "title": "Minimum Cost to Divide Array Into Subarrays",
-    "difficulty": "Hard",
-    "language": "java",
-    "acceptanceDate": "2026-12-18T11:10:31.000Z",
-    "slug": "minimum-cost-to-divide-array-into-subarrays"
   }
 ]

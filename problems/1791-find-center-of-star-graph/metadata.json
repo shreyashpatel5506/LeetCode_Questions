@@ -1,0 +1,14 @@
+{
+  "id": "1791",
+  "title": "Find Center of Star Graph",
+  "difficulty": "Easy",
+  "topics": [
+    "Graph Theory"
+  ],
+  "language": "java",
+  "slug": "find-center-of-star-graph",
+  "acceptanceDate": "2026-12-31T04:02:56.000Z",
+  "leetcodeUrl": "https://leetcode.com/problems/find-center-of-star-graph/",
+  "submissionId": 2228563830,
+  "lastUpdated": "2026-12-31T09:39:14.203Z"
+}
